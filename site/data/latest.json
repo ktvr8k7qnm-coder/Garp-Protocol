@@ -1,82 +1,3059 @@
 {
-  "active_incidents": [],
-  "as_of": null,
+  "active_incidents": [
+    {
+      "affected_services": [
+        "WARP"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:qknwl1v68721",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "provider": "cloudflare",
+      "provider_incident_id": "qknwl1v68721",
+      "schema_version": "1.0",
+      "source_url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+      "started_at": "2026-12-18T07:25:49Z",
+      "status": "investigating",
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "updated_at": "2026-12-18T07:26:16Z"
+    }
+  ],
+  "as_of": "2026-12-19T13:42:47Z",
   "correlation_signals": [],
-  "data_status": "unavailable",
-  "hourly_incident_density": [],
+  "data_status": "partial",
+  "hourly_incident_density": [
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-12T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T10:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-13T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T20:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-13T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-13T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T07:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-14T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-14T21:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-14T22:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-14T23:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-15T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T08:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-15T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T15:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-15T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T17:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-15T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T19:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-15T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-15T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T07:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-16T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T15:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-16T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T17:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-16T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-16T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T11:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-17T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T16:00:00Z"
+    },
+    {
+      "incident_starts": 2,
+      "period_start": "2026-12-17T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-17T23:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T02:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T05:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T06:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T14:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T15:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T18:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-18T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-18T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T13:00:00Z"
+    }
+  ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 0,
-    "observation_records": 0
+    "incident_records": 125,
+    "observation_records": 5
   },
   "provider_coverage": {
-    "incident_feeds_available": 0,
-    "summary_available": 0,
+    "incident_feeds_available": 3,
+    "summary_available": 3,
     "total": 5
   },
   "providers": {
     "anthropic": {
-      "active_incident_count": null,
-      "availability": "unavailable",
-      "components": [],
-      "errors": ["Awaiting first scheduled collection."],
-      "incidents_available": false,
+      "active_incident_count": 0,
+      "availability": "available",
+      "components": [
+        {
+          "name": "claude.ai",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Platform on AWS",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Console (platform.claude.com)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude in Microsoft Foundry",
+          "status": "operational"
+        },
+        {
+          "name": "Claude API (api.anthropic.com)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Models on Google Cloud (Anthropic managed)",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Code",
+          "status": "operational"
+        },
+        {
+          "name": "Claude Cowork",
+          "status": "operational"
+        },
+        {
+          "name": "Claude for Government",
+          "status": "operational"
+        },
+        {
+          "name": "Claude on Cloud Platforms",
+          "status": "operational"
+        }
+      ],
+      "errors": [],
+      "incidents_available": true,
       "name": "Anthropic",
-      "status": null,
-      "status_description": null,
-      "status_page_url": "https://status.anthropic.com"
+      "status": "none",
+      "status_description": "All Systems Operational",
+      "status_page_url": "https://status.anthropic.com",
+      "summary_available": true
     },
     "cloudflare": {
-      "active_incident_count": null,
-      "availability": "unavailable",
-      "components": [],
-      "errors": ["Awaiting first scheduled collection."],
-      "incidents_available": false,
+      "active_incident_count": 1,
+      "availability": "available",
+      "components": [
+        {
+          "name": "Amsterdam, Netherlands - (AMS)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudflare Sites and Services",
+          "status": "degraded_performance"
+        },
+        {
+          "name": "Amman, Jordan - (AMM)",
+          "status": "operational"
+        },
+        {
+          "name": "Adelaide, Australia - (ADL)",
+          "status": "operational"
+        },
+        {
+          "name": "CDN/Cache",
+          "status": "operational"
+        },
+        {
+          "name": "Americana, Brazil - (QWJ)",
+          "status": "operational"
+        },
+        {
+          "name": "Accra, Ghana - (ACC)",
+          "status": "operational"
+        },
+        {
+          "name": "Ahmedabad, India - (AMD)",
+          "status": "operational"
+        },
+        {
+          "name": "Albuquerque, United States - (ABQ)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Auckland, New Zealand - (AKL)",
+          "status": "operational"
+        },
+        {
+          "name": "Always Online",
+          "status": "operational"
+        },
+        {
+          "name": "Athens, Greece - (ATH)",
+          "status": "operational"
+        },
+        {
+          "name": "Arica, Chile - (ARI)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Algiers, Algeria - (ALG)",
+          "status": "operational"
+        },
+        {
+          "name": "Almaty, Kazakhstan - (ALA)",
+          "status": "operational"
+        },
+        {
+          "name": "Astara, Azerbaijan - (LLK)",
+          "status": "operational"
+        },
+        {
+          "name": "Anchorage, United States - (ANC)",
+          "status": "operational"
+        },
+        {
+          "name": "Ashburn, United States - (IAD)",
+          "status": "operational"
+        },
+        {
+          "name": "Brisbane, Australia - (BNE)",
+          "status": "operational"
+        },
+        {
+          "name": "Barcelona, Spain - (BCN)",
+          "status": "operational"
+        },
+        {
+          "name": "Baghdad, Iraq - (BGW)",
+          "status": "operational"
+        },
+        {
+          "name": "Asunción, Paraguay - (ASU)",
+          "status": "operational"
+        },
+        {
+          "name": "Cache Reserve",
+          "status": "operational"
+        },
+        {
+          "name": "Annaba, Algeria - (AAE)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Atlanta, United States - (ATL)",
+          "status": "operational"
+        },
+        {
+          "name": "Belgrade, Serbia - (BEG)",
+          "status": "operational"
+        },
+        {
+          "name": "CDN Cache Purge",
+          "status": "operational"
+        },
+        {
+          "name": "Baku, Azerbaijan - (GYD)",
+          "status": "operational"
+        },
+        {
+          "name": "Bangalore, India - (BLR)",
+          "status": "operational"
+        },
+        {
+          "name": "Antananarivo, Madagascar - (TNR)",
+          "status": "operational"
+        },
+        {
+          "name": "Canberra, Australia - (CBR)",
+          "status": "operational"
+        },
+        {
+          "name": "Belém, Brazil - (BEL)",
+          "status": "operational"
+        },
+        {
+          "name": "Berlin, Germany - (TXL)",
+          "status": "operational"
+        },
+        {
+          "name": "Bangkok, Thailand - (BKK)",
+          "status": "operational"
+        },
+        {
+          "name": "Cape Town, South Africa - (CPT)",
+          "status": "operational"
+        },
+        {
+          "name": "Belo Horizonte, Brazil - (CNF)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Basra, Iraq - (BSR)",
+          "status": "operational"
+        },
+        {
+          "name": "Christchurch, New Zealand - (CHC)",
+          "status": "operational"
+        },
+        {
+          "name": "Austin, United States - (AUS)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloud Connector",
+          "status": "operational"
+        },
+        {
+          "name": "Beirut, Lebanon - (BEY)",
+          "status": "operational"
+        },
+        {
+          "name": "Bandar Seri Begawan, Brunei - (BWN)",
+          "status": "operational"
+        },
+        {
+          "name": "Hagatna, Guam - (GUM)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Bangor, United States - (BGR)",
+          "status": "operational"
+        },
+        {
+          "name": "Bordeaux, France - (BOD)",
+          "status": "operational"
+        },
+        {
+          "name": "Custom Pages",
+          "status": "operational"
+        },
+        {
+          "name": "Boston, United States - (BOS)",
+          "status": "operational"
+        },
+        {
+          "name": "Bogotá, Colombia - (BOG)",
+          "status": "operational"
+        },
+        {
+          "name": "Load Balancing and Monitoring",
+          "status": "operational"
+        },
+        {
+          "name": "Dakar, Senegal - (DKR)",
+          "status": "operational"
+        },
+        {
+          "name": "Dammam, Saudi Arabia - (DMM)",
+          "status": "operational"
+        },
+        {
+          "name": "Bratislava, Slovakia - (BTS)",
+          "status": "operational"
+        },
+        {
+          "name": "Melbourne, Australia - (MEL)",
+          "status": "operational"
+        },
+        {
+          "name": "Doha, Qatar - (DOH)",
+          "status": "operational"
+        },
+        {
+          "name": "Brussels, Belgium - (BRU)",
+          "status": "operational"
+        },
+        {
+          "name": "Dar es Salaam, Tanzania - (DAR)",
+          "status": "operational"
+        },
+        {
+          "name": "Brasilia, Brazil - (BSB)",
+          "status": "operational"
+        },
+        {
+          "name": "Speed Optimizations",
+          "status": "operational"
+        },
+        {
+          "name": "Buenos Aires, Argentina - (EZE)",
+          "status": "operational"
+        },
+        {
+          "name": "Bucharest, Romania - (OTP)",
+          "status": "operational"
+        },
+        {
+          "name": "Dubai, United Arab Emirates - (DXB)",
+          "status": "operational"
+        },
+        {
+          "name": "Djibouti, Djibouti - (JIB)",
+          "status": "operational"
+        },
+        {
+          "name": "Calgary, Canada - (YYC)",
+          "status": "operational"
+        },
+        {
+          "name": "Cebu, Philippines - (CEB)",
+          "status": "operational"
+        },
+        {
+          "name": "Noumea, New Caledonia - (NOU)",
+          "status": "operational"
+        },
+        {
+          "name": "Waiting Room",
+          "status": "operational"
+        },
+        {
+          "name": "Perth, Australia - (PER)",
+          "status": "operational"
+        },
+        {
+          "name": "Budapest, Hungary - (BUD)",
+          "status": "operational"
+        },
+        {
+          "name": "Durban, South Africa - (DUR)",
+          "status": "operational"
+        },
+        {
+          "name": "Charlotte, United States - (CLT)",
+          "status": "operational"
+        },
+        {
+          "name": "Cacador, Brazil - (CFC)",
+          "status": "operational"
+        },
+        {
+          "name": "Erbil, Iraq - (EBL)",
+          "status": "operational"
+        },
+        {
+          "name": "Chandigarh, India - (IXC)",
+          "status": "operational"
+        },
+        {
+          "name": "WebSockets",
+          "status": "operational"
+        },
+        {
+          "name": "Chicago, United States - (ORD)",
+          "status": "operational"
+        },
+        {
+          "name": "Sydney, Australia - (SYD)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Chișinău, Moldova - (KIV)",
+          "status": "operational"
+        },
+        {
+          "name": "Authoritative DNS",
+          "status": "operational"
+        },
+        {
+          "name": "Campinas, Brazil - (VCP)",
+          "status": "operational"
+        },
+        {
+          "name": "Changde, China - (CGD)",
+          "status": "operational"
+        },
+        {
+          "name": "Haifa, Israel - (HFA)",
+          "status": "operational"
+        },
+        {
+          "name": "Gaborone, Botswana - (GBE)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Copenhagen, Denmark - (CPH)",
+          "status": "operational"
+        },
+        {
+          "name": "Chennai, India - (MAA)",
+          "status": "operational"
+        },
+        {
+          "name": "Harare, Zimbabwe - (HRE)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Jeddah, Saudi Arabia - (JED)",
+          "status": "operational"
+        },
+        {
+          "name": "Tahiti, French Polynesia - (PPT)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Cleveland, United States - (CLE)",
+          "status": "operational"
+        },
+        {
+          "name": "DNS Firewall",
+          "status": "operational"
+        },
+        {
+          "name": "Johannesburg, South Africa - (JNB)",
+          "status": "operational"
+        },
+        {
+          "name": "Kuwait City, Kuwait - (KWI)",
+          "status": "operational"
+        },
+        {
+          "name": "Dublin, Ireland - (DUB)",
+          "status": "operational"
+        },
+        {
+          "name": "Columbus, United States - (CMH)",
+          "status": "operational"
+        },
+        {
+          "name": "DNS Root Servers",
+          "status": "operational"
+        },
+        {
+          "name": "Córdoba, Argentina - (COR)",
+          "status": "operational"
+        },
+        {
+          "name": "Suva, Fiji - (SUV)",
+          "status": "operational"
+        },
+        {
+          "name": "Dallas, United States - (DFW)",
+          "status": "operational"
+        },
+        {
+          "name": "Düsseldorf, Germany - (DUS)",
+          "status": "operational"
+        },
+        {
+          "name": "Manama, Bahrain - (BAH)",
+          "status": "operational"
+        },
+        {
+          "name": "DNS Updates",
+          "status": "operational"
+        },
+        {
+          "name": "Kigali, Rwanda - (KGL)",
+          "status": "operational"
+        },
+        {
+          "name": "Chittagong, Bangladesh - (CGP)",
+          "status": "operational"
+        },
+        {
+          "name": "Hobart, Australia - (HBA)",
+          "status": "operational"
+        },
+        {
+          "name": "Frankfurt, Germany - (FRA)",
+          "status": "operational"
+        },
+        {
+          "name": "Muscat, Oman - (MCT)",
+          "status": "operational"
+        },
+        {
+          "name": "Denver, United States - (DEN)",
+          "status": "operational"
+        },
+        {
+          "name": "Colombo, Sri Lanka - (CMB)",
+          "status": "operational"
+        },
+        {
+          "name": "Lagos, Nigeria - (LOS)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Recursive DNS",
+          "status": "operational"
+        },
+        {
+          "name": "Curitiba, Brazil - (CWB)",
+          "status": "operational"
+        },
+        {
+          "name": "Wellington, New Zealand - (WLG)",
+          "status": "operational"
+        },
+        {
+          "name": "Luanda, Angola - (LAD)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Detroit, United States - (DTW)",
+          "status": "operational"
+        },
+        {
+          "name": "Geneva, Switzerland - (GVA)",
+          "status": "operational"
+        },
+        {
+          "name": "Dhaka, Bangladesh - (DAC)",
+          "status": "operational"
+        },
+        {
+          "name": "Florianopolis, Brazil - (FLN)",
+          "status": "operational"
+        },
+        {
+          "name": "Najaf, Iraq - (NJF)",
+          "status": "operational"
+        },
+        {
+          "name": "Secondary DNS",
+          "status": "operational"
+        },
+        {
+          "name": "Fortaleza, Brazil - (FOR)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Gothenburg, Sweden - (GOT)",
+          "status": "operational"
+        },
+        {
+          "name": "Maputo, Mozambique - (MPM)",
+          "status": "operational"
+        },
+        {
+          "name": "Foshan, China - (FUO)",
+          "status": "operational"
+        },
+        {
+          "name": "Nasiriyah, Iraq - (XNH)",
+          "status": "operational"
+        },
+        {
+          "name": "Durham, United States - (RDU)",
+          "status": "operational"
+        },
+        {
+          "name": "DNSSEC Updates",
+          "status": "operational"
+        },
+        {
+          "name": "Mombasa, Kenya - (MBA)",
+          "status": "operational"
+        },
+        {
+          "name": "Hamburg, Germany - (HAM)",
+          "status": "operational"
+        },
+        {
+          "name": "Ramallah - (ZDM)",
+          "status": "operational"
+        },
+        {
+          "name": "Georgetown, Guyana - (GEO)",
+          "status": "operational"
+        },
+        {
+          "name": "Fukuoka, Japan - (FUK)",
+          "status": "operational"
+        },
+        {
+          "name": "Network",
+          "status": "operational"
+        },
+        {
+          "name": "Guadalajara, Mexico - (GDL)",
+          "status": "operational"
+        },
+        {
+          "name": "North America",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Helsinki, Finland - (HEL)",
+          "status": "operational"
+        },
+        {
+          "name": "Riyadh, Saudi Arabia - (RUH)",
+          "status": "operational"
+        },
+        {
+          "name": "Argo Smart Routing",
+          "status": "operational"
+        },
+        {
+          "name": "Nairobi, Kenya - (NBO)",
+          "status": "operational"
+        },
+        {
+          "name": "Goiania, Brazil - (GYN)",
+          "status": "operational"
+        },
+        {
+          "name": "Fuzhou, China - (FOC)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Halifax, Canada - (YHZ)",
+          "status": "operational"
+        },
+        {
+          "name": "Europe",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Guangzhou, China - (CAN)",
+          "status": "operational"
+        },
+        {
+          "name": "Istanbul, Turkey - (IST)",
+          "status": "operational"
+        },
+        {
+          "name": "Guatemala City, Guatemala - (GUA)",
+          "status": "operational"
+        },
+        {
+          "name": "Honolulu, United States - (HNL)",
+          "status": "operational"
+        },
+        {
+          "name": "Bring Your Own IP (BYOIP)",
+          "status": "operational"
+        },
+        {
+          "name": "Sulaymaniyah, Iraq - (ISU)",
+          "status": "operational"
+        },
+        {
+          "name": "Oran, Algeria - (ORN)",
+          "status": "operational"
+        },
+        {
+          "name": "Latin America & the Caribbean",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Tel Aviv, Israel - (TLV)",
+          "status": "operational"
+        },
+        {
+          "name": "Houston, United States - (IAH)",
+          "status": "operational"
+        },
+        {
+          "name": "Guayaquil, Ecuador - (GYE)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Chengmai, China - (HAK)",
+          "status": "operational"
+        },
+        {
+          "name": "Ouagadougou, Burkina Faso - (OUA)",
+          "status": "operational"
+        },
+        {
+          "name": "Izmir, Turkey - (ADB)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloud Network Interconnect (CNI)",
+          "status": "operational"
+        },
+        {
+          "name": "Asia",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Kyiv, Ukraine - (KBP)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Port Louis, Mauritius - (MRU)",
+          "status": "operational"
+        },
+        {
+          "name": "Indianapolis, United States - (IND)",
+          "status": "operational"
+        },
+        {
+          "name": "Hanoi, Vietnam - (HAN)",
+          "status": "operational"
+        },
+        {
+          "name": "Health Checks",
+          "status": "operational"
+        },
+        {
+          "name": "Africa",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Lisbon, Portugal - (LIS)",
+          "status": "operational"
+        },
+        {
+          "name": "Jacksonville, United States - (JAX)",
+          "status": "operational"
+        },
+        {
+          "name": "Hengshui, China - (SJW)",
+          "status": "operational"
+        },
+        {
+          "name": "Joinville, Brazil - (JOI)",
+          "status": "operational"
+        },
+        {
+          "name": "Infrastructure",
+          "status": "operational"
+        },
+        {
+          "name": "London, United Kingdom - (LHR)",
+          "status": "operational"
+        },
+        {
+          "name": "Middle East",
+          "status": "operational"
+        },
+        {
+          "name": "Kansas City, United States - (MCI)",
+          "status": "operational"
+        },
+        {
+          "name": "Ho Chi Minh City, Vietnam - (SGN)",
+          "status": "operational"
+        },
+        {
+          "name": "Tunis, Tunisia - (TUN)",
+          "status": "operational"
+        },
+        {
+          "name": "Juazeiro do Norte, Brazil - (JDO)",
+          "status": "operational"
+        },
+        {
+          "name": "IP Geolocation",
+          "status": "operational"
+        },
+        {
+          "name": "Hong Kong - (HKG)",
+          "status": "operational"
+        },
+        {
+          "name": "Oceania",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Lima, Peru - (LIM)",
+          "status": "operational"
+        },
+        {
+          "name": "Luxembourg City, Luxembourg - (LUX)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudflare Network Firewall",
+          "status": "operational"
+        },
+        {
+          "name": "Kingston, Jamaica - (KIN)",
+          "status": "operational"
+        },
+        {
+          "name": "Kinshasa, Congo - Kinshasa - (FIH)",
+          "status": "operational"
+        },
+        {
+          "name": "Las Vegas, United States - (LAS)",
+          "status": "operational"
+        },
+        {
+          "name": "Hyderabad, India - (HYD)",
+          "status": "operational"
+        },
+        {
+          "name": "Magic Transit",
+          "status": "operational"
+        },
+        {
+          "name": "Manaus, Brazil - (MAO)",
+          "status": "operational"
+        },
+        {
+          "name": "Lyon, France - (LYS)",
+          "status": "operational"
+        },
+        {
+          "name": "Cairo, Egypt - (CAI)",
+          "status": "operational"
+        },
+        {
+          "name": "Los Angeles, United States - (LAX)",
+          "status": "operational"
+        },
+        {
+          "name": "Madrid, Spain - (MAD)",
+          "status": "operational"
+        },
+        {
+          "name": "Medellín, Colombia - (MDE)",
+          "status": "operational"
+        },
+        {
+          "name": "Islamabad, Pakistan - (ISB)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudflare WAN",
+          "status": "operational"
+        },
+        {
+          "name": "Windhoek, Namibia - (WDH)",
+          "status": "operational"
+        },
+        {
+          "name": "Manchester, United Kingdom - (MAN)",
+          "status": "operational"
+        },
+        {
+          "name": "Memphis, United States - (MEM)",
+          "status": "operational"
+        },
+        {
+          "name": "Spectrum",
+          "status": "operational"
+        },
+        {
+          "name": "Jakarta, Indonesia - (CGK)",
+          "status": "operational"
+        },
+        {
+          "name": "Neuquen, Argentina - (NQN)",
+          "status": "operational"
+        },
+        {
+          "name": "Yamoussoukro, Côte d’Ivoire - (ASK)",
+          "status": "operational"
+        },
+        {
+          "name": "Marseille, France - (MRS)",
+          "status": "operational"
+        },
+        {
+          "name": "Panama City, Panama - (PTY)",
+          "status": "operational"
+        },
+        {
+          "name": "Mexico City, Mexico - (MEX)",
+          "status": "operational"
+        },
+        {
+          "name": "Time Services",
+          "status": "operational"
+        },
+        {
+          "name": "Abidjan, Côte d’Ivoire - (ABJ)",
+          "status": "operational"
+        },
+        {
+          "name": "Miami, United States - (MIA)",
+          "status": "operational"
+        },
+        {
+          "name": "Milan, Italy - (MXP)",
+          "status": "operational"
+        },
+        {
+          "name": "Jinan, China - (TNA)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Paramaribo, Suriname - (PBM)",
+          "status": "operational"
+        },
+        {
+          "name": "Kampala, Uganda - (EBB)",
+          "status": "operational"
+        },
+        {
+          "name": "China Network",
+          "status": "operational"
+        },
+        {
+          "name": "Dashboard",
+          "status": "operational"
+        },
+        {
+          "name": "Minneapolis, United States - (MSP)",
+          "status": "operational"
+        },
+        {
+          "name": "Porto Alegre, Brazil - (POA)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Minsk, Belarus - (MSQ)",
+          "status": "operational"
+        },
+        {
+          "name": "API",
+          "status": "operational"
+        },
+        {
+          "name": "Montréal, Canada - (YUL)",
+          "status": "operational"
+        },
+        {
+          "name": "Moscow, Russia - (DME)",
+          "status": "operational"
+        },
+        {
+          "name": "Johor Bahru, Malaysia - (JHB)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Saint-Denis, Réunion - (RUN)",
+          "status": "operational"
+        },
+        {
+          "name": "Quito, Ecuador - (UIO)",
+          "status": "operational"
+        },
+        {
+          "name": "Munich, Germany - (MUC)",
+          "status": "operational"
+        },
+        {
+          "name": "Kanpur, India - (KNU)",
+          "status": "operational"
+        },
+        {
+          "name": "Nashville, United States - (BNA)",
+          "status": "operational"
+        },
+        {
+          "name": "Account Management",
+          "status": "operational"
+        },
+        {
+          "name": "Newark, United States - (EWR)",
+          "status": "operational"
+        },
+        {
+          "name": "Nicosia, Cyprus - (LCA)",
+          "status": "operational"
+        },
+        {
+          "name": "Audit Logs",
+          "status": "operational"
+        },
+        {
+          "name": "Kaohsiung City - (KHH)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Recife, Brazil - (REC)",
+          "status": "operational"
+        },
+        {
+          "name": "Oslo, Norway - (OSL)",
+          "status": "operational"
+        },
+        {
+          "name": "Billing",
+          "status": "operational"
+        },
+        {
+          "name": "Norfolk, United States - (ORF)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Karachi, Pakistan - (KHI)",
+          "status": "operational"
+        },
+        {
+          "name": "Ribeirao Preto, Brazil - (RAO)",
+          "status": "operational"
+        },
+        {
+          "name": "Rio de Janeiro, Brazil - (GIG)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Kathmandu, Nepal - (KTM)",
+          "status": "operational"
+        },
+        {
+          "name": "Palermo, Italy - (PMO)",
+          "status": "operational"
+        },
+        {
+          "name": "Oklahoma City, United States - (OKC)",
+          "status": "operational"
+        },
+        {
+          "name": "FedRamp Dashboard",
+          "status": "operational"
+        },
+        {
+          "name": "Paris, France - (CDG)",
+          "status": "operational"
+        },
+        {
+          "name": "Omaha, United States - (OMA)",
+          "status": "operational"
+        },
+        {
+          "name": "Notifications",
+          "status": "operational"
+        },
+        {
+          "name": "Prague, Czechia - (PRG)",
+          "status": "operational"
+        },
+        {
+          "name": "Kolkata, India - (CCU)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "San José, Costa Rica - (SJO)",
+          "status": "operational"
+        },
+        {
+          "name": "Subscriptions",
+          "status": "operational"
+        },
+        {
+          "name": "Santiago, Chile - (SCL)",
+          "status": "operational"
+        },
+        {
+          "name": "Reykjavík, Iceland - (KEF)",
+          "status": "operational"
+        },
+        {
+          "name": "Philadelphia, United States - (PHL)",
+          "status": "operational"
+        },
+        {
+          "name": "User Profiles",
+          "status": "operational"
+        },
+        {
+          "name": "Lusaka, Zambia - (LUN)",
+          "status": "operational"
+        },
+        {
+          "name": "Kuala Lumpur, Malaysia - (KUL)",
+          "status": "operational"
+        },
+        {
+          "name": "Phoenix, United States - (PHX)",
+          "status": "operational"
+        },
+        {
+          "name": "Riga, Latvia - (RIX)",
+          "status": "operational"
+        },
+        {
+          "name": "Santo Domingo, Dominican Republic - (SDQ)",
+          "status": "operational"
+        },
+        {
+          "name": "Addis Ababa, Ethiopia - (ADD)",
+          "status": "operational"
+        },
+        {
+          "name": "Zones",
+          "status": "operational"
+        },
+        {
+          "name": "Rome, Italy - (FCO)",
+          "status": "operational"
+        },
+        {
+          "name": "Pittsburgh, United States - (PIT)",
+          "status": "operational"
+        },
+        {
+          "name": "São José do Rio Preto, Brazil - (SJP)",
+          "status": "operational"
+        },
+        {
+          "name": "Zone Versioning",
+          "status": "operational"
+        },
+        {
+          "name": "Portland, United States - (PDX)",
+          "status": "operational"
+        },
+        {
+          "name": "Saint Petersburg, Russia - (LED)",
+          "status": "operational"
+        },
+        {
+          "name": "Beijing, China - (PKX)",
+          "status": "operational"
+        },
+        {
+          "name": "São José dos Campos, Brazil - (SJK)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Abuse Reports",
+          "status": "operational"
+        },
+        {
+          "name": "Constantine, Algeria - (CZL)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "São Paulo, Brazil - (GRU)",
+          "status": "operational"
+        },
+        {
+          "name": "Queretaro, Mexico - (QRO)",
+          "status": "operational"
+        },
+        {
+          "name": "Blog",
+          "status": "operational"
+        },
+        {
+          "name": "Valletta, Malta - (MLA)",
+          "status": "operational"
+        },
+        {
+          "name": "Douala, Cameroon - (DLA)",
+          "status": "operational"
+        },
+        {
+          "name": "Richmond, United States - (RIC)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Community Site",
+          "status": "operational"
+        },
+        {
+          "name": "Sorocaba, Brazil - (SOD)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Skopje, Macedonia - (SKP)",
+          "status": "operational"
+        },
+        {
+          "name": "Lilongwe, Malawi - (LLW)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Sofia, Bulgaria - (SOF)",
+          "status": "operational"
+        },
+        {
+          "name": "Macau - (MFM)",
+          "status": "operational"
+        },
+        {
+          "name": "Sacramento, United States - (SMF)",
+          "status": "operational"
+        },
+        {
+          "name": "Developer's Site",
+          "status": "operational"
+        },
+        {
+          "name": "Stockholm, Sweden - (ARN)",
+          "status": "operational"
+        },
+        {
+          "name": "Salt Lake City, United States - (SLC)",
+          "status": "operational"
+        },
+        {
+          "name": "Marketing Site",
+          "status": "operational"
+        },
+        {
+          "name": "Male, Maldives - (MLE)",
+          "status": "operational"
+        },
+        {
+          "name": "Tegucigalpa, Honduras - (TGU)",
+          "status": "operational"
+        },
+        {
+          "name": "Support Site",
+          "status": "operational"
+        },
+        {
+          "name": "Timbo, Brazil - (NVT)",
+          "status": "operational"
+        },
+        {
+          "name": "Stuttgart, Germany - (STR)",
+          "status": "operational"
+        },
+        {
+          "name": "San Antonio, United States - (SAT)",
+          "status": "operational"
+        },
+        {
+          "name": "SSL Certificate Provisioning",
+          "status": "operational"
+        },
+        {
+          "name": "Manila, Philippines - (MNL)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "San Diego, United States - (SAN)",
+          "status": "operational"
+        },
+        {
+          "name": "Tallinn, Estonia - (TLL)",
+          "status": "operational"
+        },
+        {
+          "name": "Uberlandia, Brazil - (UDI)",
+          "status": "operational"
+        },
+        {
+          "name": "Mumbai, India - (BOM)",
+          "status": "operational"
+        },
+        {
+          "name": "SSL for SaaS Provisioning",
+          "status": "operational"
+        },
+        {
+          "name": "Tbilisi, Georgia - (TBS)",
+          "status": "operational"
+        },
+        {
+          "name": "San Francisco, United States - (SFO)",
+          "status": "operational"
+        },
+        {
+          "name": "Vitoria, Brazil - (VIX)",
+          "status": "operational"
+        },
+        {
+          "name": "San Jose, United States - (SJC)",
+          "status": "operational"
+        },
+        {
+          "name": "Thessaloniki, Greece - (SKG)",
+          "status": "operational"
+        },
+        {
+          "name": "Nagpur, India - (NAG)",
+          "status": "operational"
+        },
+        {
+          "name": "Keyless SSL",
+          "status": "operational"
+        },
+        {
+          "name": "Saskatoon, Canada - (YXE)",
+          "status": "operational"
+        },
+        {
+          "name": "Naha, Japan - (OKA)",
+          "status": "operational"
+        },
+        {
+          "name": "Tirana, Albania - (TIA)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Campos dos Goytacazes, Brazil - (CAW)",
+          "status": "operational"
+        },
+        {
+          "name": "API Shield",
+          "status": "operational"
+        },
+        {
+          "name": "Seattle, United States - (SEA)",
+          "status": "operational"
+        },
+        {
+          "name": "Vienna, Austria - (VIE)",
+          "status": "operational"
+        },
+        {
+          "name": "New Delhi, India - (DEL)",
+          "status": "operational"
+        },
+        {
+          "name": "Bot Management",
+          "status": "operational"
+        },
+        {
+          "name": "Chapeco, Brazil - (XAP)",
+          "status": "operational"
+        },
+        {
+          "name": "Osaka, Japan - (KIX)",
+          "status": "operational"
+        },
+        {
+          "name": "Vilnius, Lithuania - (VNO)",
+          "status": "operational"
+        },
+        {
+          "name": "Sioux Falls, United States - (FSD)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Bridgetown, Barbados - (BGI)",
+          "status": "operational"
+        },
+        {
+          "name": "Brand Protection",
+          "status": "operational"
+        },
+        {
+          "name": "Warsaw, Poland - (WAW)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "St. Louis, United States - (STL)",
+          "status": "operational"
+        },
+        {
+          "name": "Patna, India - (PAT)",
+          "status": "operational"
+        },
+        {
+          "name": "Challenge Platform",
+          "status": "operational"
+        },
+        {
+          "name": "St. George's, Grenada - (GND)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Phnom Penh, Cambodia - (PNH)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Tallahassee, United States - (TLH)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudforce One Reports",
+          "status": "operational"
+        },
+        {
+          "name": "Santiago de los Caballeros, Dominican Republic - (STI)",
+          "status": "operational"
+        },
+        {
+          "name": "Wroclaw, Poland - (WRO)",
+          "status": "operational"
+        },
+        {
+          "name": "Zagreb, Croatia - (ZAG)",
+          "status": "operational"
+        },
+        {
+          "name": "Firewall",
+          "status": "operational"
+        },
+        {
+          "name": "Qingdao, China - (TAO)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Tampa, United States - (TPA)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "La Paz, Bolivia - (LPB)",
+          "status": "operational"
+        },
+        {
+          "name": "Toronto, Canada - (YYZ)",
+          "status": "operational"
+        },
+        {
+          "name": "Seoul, South Korea - (ICN)",
+          "status": "operational"
+        },
+        {
+          "name": "Lists",
+          "status": "operational"
+        },
+        {
+          "name": "Zurich, Switzerland - (ZRH)",
+          "status": "operational"
+        },
+        {
+          "name": "Vancouver, Canada - (YVR)",
+          "status": "operational"
+        },
+        {
+          "name": "Shanghai, China - (SHA)",
+          "status": "operational"
+        },
+        {
+          "name": "Page Shield",
+          "status": "operational"
+        },
+        {
+          "name": "San Juan, Puerto Rico - (SJU)",
+          "status": "operational"
+        },
+        {
+          "name": "Singapore, Singapore - (SIN)",
+          "status": "operational"
+        },
+        {
+          "name": "Winnipeg, Canada - (YWG)",
+          "status": "operational"
+        },
+        {
+          "name": "Barranquilla, Colombia - (BAQ)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Precursor",
+          "status": "operational"
+        },
+        {
+          "name": "Surat Thani, Thailand - (URT)",
+          "status": "operational"
+        },
+        {
+          "name": "Rules",
+          "status": "operational"
+        },
+        {
+          "name": "Palmas, Brazil - (PMW)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Cincinnati, United States - (CVG)",
+          "status": "operational"
+        },
+        {
+          "name": "Taipei - (TPE)",
+          "status": "operational"
+        },
+        {
+          "name": "Security Center",
+          "status": "operational"
+        },
+        {
+          "name": "Aracatuba, Brazil - (ARU)",
+          "status": "operational"
+        },
+        {
+          "name": "Monterrey, Mexico - (MTY)",
+          "status": "operational"
+        },
+        {
+          "name": "Turnstile",
+          "status": "operational"
+        },
+        {
+          "name": "Port of Spain, Trinidad & Tobago - (POS)",
+          "status": "operational"
+        },
+        {
+          "name": "Salvador, Brazil - (SSA)",
+          "status": "operational"
+        },
+        {
+          "name": "URL Scanner",
+          "status": "operational"
+        },
+        {
+          "name": "OHTTP Relay",
+          "status": "operational"
+        },
+        {
+          "name": "Tokyo, Japan - (NRT)",
+          "status": "operational"
+        },
+        {
+          "name": "Workers AI",
+          "status": "operational"
+        },
+        {
+          "name": "Ulaanbaatar, Mongolia - (ULN)",
+          "status": "operational"
+        },
+        {
+          "name": "AI Gateway",
+          "status": "operational"
+        },
+        {
+          "name": "Vientiane, Laos - (VTE)",
+          "status": "operational"
+        },
+        {
+          "name": "AI Search",
+          "status": "operational"
+        },
+        {
+          "name": "MCP Portal",
+          "status": "operational"
+        },
+        {
+          "name": "Replicate",
+          "status": "operational"
+        },
+        {
+          "name": "Nanchang, China - (KHN)",
+          "status": "operational"
+        },
+        {
+          "name": "Vectorize",
+          "status": "operational"
+        },
+        {
+          "name": "Workers",
+          "status": "degraded_performance"
+        },
+        {
+          "name": "Yerevan, Armenia - (EVN)",
+          "status": "operational"
+        },
+        {
+          "name": "Durable Objects",
+          "status": "operational"
+        },
+        {
+          "name": "Yogyakarta, Indonesia - (JOG)",
+          "status": "operational"
+        },
+        {
+          "name": "Artifacts",
+          "status": "operational"
+        },
+        {
+          "name": "Browser Run",
+          "status": "operational"
+        },
+        {
+          "name": "Containers",
+          "status": "operational"
+        },
+        {
+          "name": "D1",
+          "status": "operational"
+        },
+        {
+          "name": "Distributed Web Gateway",
+          "status": "operational"
+        },
+        {
+          "name": "Ethereum Gateway",
+          "status": "operational"
+        },
+        {
+          "name": "Hyperdrive",
+          "status": "operational"
+        },
+        {
+          "name": "Cagayan de Oro, Philippines - (CGY)",
+          "status": "operational"
+        },
+        {
+          "name": "Snippets",
+          "status": "operational"
+        },
+        {
+          "name": "Ljubljana, Slovenia - (LJU)",
+          "status": "operational"
+        },
+        {
+          "name": "Pages",
+          "status": "operational"
+        },
+        {
+          "name": "Prishtine , Kosovo - (PRN)",
+          "status": "operational"
+        },
+        {
+          "name": "Pipelines",
+          "status": "operational"
+        },
+        {
+          "name": "Queues",
+          "status": "degraded_performance"
+        },
+        {
+          "name": "R2",
+          "status": "operational"
+        },
+        {
+          "name": "R2 Data Catalog",
+          "status": "operational"
+        },
+        {
+          "name": "Kochi, India - (COK)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Cuiaba, Brazil - (CGB)",
+          "status": "operational"
+        },
+        {
+          "name": "R2 SQL",
+          "status": "operational"
+        },
+        {
+          "name": "Randomness Beacon",
+          "status": "operational"
+        },
+        {
+          "name": "Workers Assets",
+          "status": "operational"
+        },
+        {
+          "name": "Denpasar, Indonesia - (DPS)",
+          "status": "operational"
+        },
+        {
+          "name": "Workers Builds",
+          "status": "operational"
+        },
+        {
+          "name": "Kannur, India - (CNN)",
+          "status": "operational"
+        },
+        {
+          "name": "Workers Preview",
+          "status": "operational"
+        },
+        {
+          "name": "Workers KV",
+          "status": "operational"
+        },
+        {
+          "name": "Workflows",
+          "status": "operational"
+        },
+        {
+          "name": "Wrangler",
+          "status": "operational"
+        },
+        {
+          "name": "Workers VPC",
+          "status": "operational"
+        },
+        {
+          "name": "Analytics",
+          "status": "operational"
+        },
+        {
+          "name": "Log Explorer",
+          "status": "operational"
+        },
+        {
+          "name": "Logs",
+          "status": "operational"
+        },
+        {
+          "name": "Observatory",
+          "status": "operational"
+        },
+        {
+          "name": "Radar",
+          "status": "operational"
+        },
+        {
+          "name": "Trace",
+          "status": "operational"
+        },
+        {
+          "name": "Web Analytics",
+          "status": "operational"
+        },
+        {
+          "name": "Cali, Colombia - (CLO)",
+          "status": "operational"
+        },
+        {
+          "name": "Workers Observability",
+          "status": "operational"
+        },
+        {
+          "name": "Zaraz",
+          "status": "operational"
+        },
+        {
+          "name": "San Pedro Sula, Honduras - (SAP)",
+          "status": "operational"
+        },
+        {
+          "name": "Email Routing",
+          "status": "operational"
+        },
+        {
+          "name": "Email Sending",
+          "status": "operational"
+        },
+        {
+          "name": "Registrar",
+          "status": "operational"
+        },
+        {
+          "name": "Registration Data Access Protocol (RDAP)",
+          "status": "operational"
+        },
+        {
+          "name": "Zero Trust",
+          "status": "operational"
+        },
+        {
+          "name": "Access",
+          "status": "operational"
+        },
+        {
+          "name": "Area 1 - API",
+          "status": "operational"
+        },
+        {
+          "name": "Area 1 - Dash",
+          "status": "operational"
+        },
+        {
+          "name": "Browser Isolation",
+          "status": "operational"
+        },
+        {
+          "name": "Cloud Access Security Broker (CASB)",
+          "status": "operational"
+        },
+        {
+          "name": "Cloud App Control / Kivera",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudflare One Client",
+          "status": "operational"
+        },
+        {
+          "name": "Data Loss Prevention (DLP)",
+          "status": "operational"
+        },
+        {
+          "name": "Digital Experience Monitoring (DEX)",
+          "status": "operational"
+        },
+        {
+          "name": "Email Security (Area1)",
+          "status": "operational"
+        },
+        {
+          "name": "Email Security (Zero Trust)",
+          "status": "operational"
+        },
+        {
+          "name": "Gateway",
+          "status": "operational"
+        },
+        {
+          "name": "Cloudflare One Appliance",
+          "status": "operational"
+        },
+        {
+          "name": "Mesh",
+          "status": "operational"
+        },
+        {
+          "name": "Tunnel",
+          "status": "operational"
+        },
+        {
+          "name": "WARP",
+          "status": "degraded_performance"
+        },
+        {
+          "name": "Zero Trust Dashboard",
+          "status": "operational"
+        },
+        {
+          "name": "Image Resizing",
+          "status": "operational"
+        },
+        {
+          "name": "Images",
+          "status": "operational"
+        },
+        {
+          "name": "Stream",
+          "status": "operational"
+        },
+        {
+          "name": "Realtime SFU",
+          "status": "operational"
+        },
+        {
+          "name": "Realtime TURN Service",
+          "status": "operational"
+        },
+        {
+          "name": "RealtimeKit",
+          "status": "operational"
+        },
+        {
+          "name": "Data Localization Suite",
+          "status": "operational"
+        },
+        {
+          "name": "Geo-Key Manager",
+          "status": "operational"
+        },
+        {
+          "name": "Shenzhen, China - (SZX)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Guiyang, China - (KWE)",
+          "status": "operational"
+        },
+        {
+          "name": "Shaoxing, China - (HGH)",
+          "status": "operational"
+        },
+        {
+          "name": "Changzhou, China - (CZX)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Kunming, China - (KMG)",
+          "status": "operational"
+        },
+        {
+          "name": "Chiang Mai, Thailand - (CNX)",
+          "status": "operational"
+        },
+        {
+          "name": "Zhengzhou, China - (CGO)",
+          "status": "operational"
+        },
+        {
+          "name": "Yangquan, China - (TYN)",
+          "status": "operational"
+        },
+        {
+          "name": "Changsha, China - (CSX)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Dalian, China - (DLC)",
+          "status": "operational"
+        },
+        {
+          "name": "Chongqing, China - (CKG)",
+          "status": "operational"
+        },
+        {
+          "name": "Xiangyang, China - (XFN)",
+          "status": "operational"
+        },
+        {
+          "name": "Da Nang, Vietnam - (DAD)",
+          "status": "operational"
+        },
+        {
+          "name": "Jiaxing, China - (JXG)",
+          "status": "operational"
+        },
+        {
+          "name": "Tarlac City, Philippines - (CRK)",
+          "status": "operational"
+        },
+        {
+          "name": "Thimphu, Bhutan - (PBH)",
+          "status": "operational"
+        },
+        {
+          "name": "Baoji, China - (XIY)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Kuching, Malaysia - (KCH)",
+          "status": "operational"
+        },
+        {
+          "name": "Aktobe, Kazakhstan - (AKX)",
+          "status": "operational"
+        },
+        {
+          "name": "Tongren, China - (TEN)",
+          "status": "operational"
+        },
+        {
+          "name": "Taizhou, China - (HYN)",
+          "status": "operational"
+        },
+        {
+          "name": "Bishkek, Kyrgyzstan - (FRU)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Malang, Indonesia - (MLG)",
+          "status": "operational"
+        },
+        {
+          "name": "Lahore, Pakistan - (LHE)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Chengdu, China - (CTU)",
+          "status": "operational"
+        },
+        {
+          "name": "Agra, India - (AGR)",
+          "status": "operational"
+        },
+        {
+          "name": "Coimbatore, India - (CJB)",
+          "status": "operational"
+        },
+        {
+          "name": "Xingyi, China - (ACX)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Bhubaneswar, India - (BBI)",
+          "status": "operational"
+        },
+        {
+          "name": "Luoyang, China - (LYA)",
+          "status": "partial_outage"
+        },
+        {
+          "name": "Pune, India - (PNQ)",
+          "status": "operational"
+        },
+        {
+          "name": "Sambalpur, India - (JRG)",
+          "status": "operational"
+        },
+        {
+          "name": "Anshun, China - (AVA)",
+          "status": "operational"
+        },
+        {
+          "name": "Astana, Kazakhstan - (NQZ)",
+          "status": "under_maintenance"
+        },
+        {
+          "name": "Jamnagar, India - (BDQ)",
+          "status": "operational"
+        },
+        {
+          "name": "Udaipur, India - (UDR)",
+          "status": "operational"
+        },
+        {
+          "name": "Jalandhar, India - (AIP)",
+          "status": "operational"
+        },
+        {
+          "name": "Lanzhou, China - (LHW)",
+          "status": "operational"
+        },
+        {
+          "name": "Dushanbe, Tajikistan - (DYU)",
+          "status": "operational"
+        },
+        {
+          "name": "Ludhiana, India - (LUH)",
+          "status": "operational"
+        },
+        {
+          "name": "“Jaipur”, India - (JAI)",
+          "status": "operational"
+        },
+        {
+          "name": "Wuhan, China - (WUH)",
+          "status": "operational"
+        },
+        {
+          "name": "Nagaon, India - (TEZ)",
+          "status": "operational"
+        }
+      ],
+      "errors": [],
+      "incidents_available": true,
       "name": "Cloudflare",
-      "status": null,
-      "status_description": null,
-      "status_page_url": "https://www.cloudflarestatus.com"
+      "status": "minor",
+      "status_description": "Partially Degraded Service",
+      "status_page_url": "https://www.cloudflarestatus.com",
+      "summary_available": true
     },
     "groq": {
       "active_incident_count": null,
       "availability": "unavailable",
       "components": [],
-      "errors": ["Awaiting first scheduled collection."],
+      "errors": [
+        "Summary API unavailable: Expecting value: line 1 column 1 (char 0)",
+        "Incident API unavailable: Expecting value: line 1 column 1 (char 0)"
+      ],
       "incidents_available": false,
       "name": "Groq",
       "status": null,
       "status_description": null,
-      "status_page_url": "https://status.groq.com"
+      "status_page_url": "https://status.groq.com",
+      "summary_available": false
     },
     "huggingface": {
       "active_incident_count": null,
       "availability": "unavailable",
       "components": [],
-      "errors": ["Awaiting first scheduled collection."],
+      "errors": [
+        "Summary API unavailable: Expecting value: line 1 column 1 (char 0)",
+        "Incident API unavailable: Expecting value: line 1 column 1 (char 0)"
+      ],
       "incidents_available": false,
       "name": "Hugging Face",
       "status": null,
       "status_description": null,
-      "status_page_url": "https://status.huggingface.co"
+      "status_page_url": "https://status.huggingface.co",
+      "summary_available": false
     },
     "openai": {
-      "active_incident_count": null,
-      "availability": "unavailable",
-      "components": [],
-      "errors": ["Awaiting first scheduled collection."],
-      "incidents_available": false,
+      "active_incident_count": 0,
+      "availability": "available",
+      "components": [
+        {
+          "name": "Chat Completions",
+          "status": "operational"
+        },
+        {
+          "name": "Responses",
+          "status": "operational"
+        },
+        {
+          "name": "Agents",
+          "status": "operational"
+        },
+        {
+          "name": "Decisions",
+          "status": "operational"
+        },
+        {
+          "name": "Fine-tuning",
+          "status": "operational"
+        },
+        {
+          "name": "Embeddings",
+          "status": "operational"
+        },
+        {
+          "name": "Images",
+          "status": "operational"
+        },
+        {
+          "name": "Batch",
+          "status": "operational"
+        },
+        {
+          "name": "Audio",
+          "status": "operational"
+        },
+        {
+          "name": "Moderations",
+          "status": "operational"
+        },
+        {
+          "name": "Realtime",
+          "status": "operational"
+        },
+        {
+          "name": "Files",
+          "status": "operational"
+        },
+        {
+          "name": "Login",
+          "status": "operational"
+        },
+        {
+          "name": "Live",
+          "status": "operational"
+        },
+        {
+          "name": "Conversations",
+          "status": "operational"
+        },
+        {
+          "name": "Login",
+          "status": "operational"
+        },
+        {
+          "name": "ChatGPT Work",
+          "status": "operational"
+        },
+        {
+          "name": "Codex in ChatGPT Desktop",
+          "status": "operational"
+        },
+        {
+          "name": "Compliance API",
+          "status": "operational"
+        },
+        {
+          "name": "Search",
+          "status": "operational"
+        },
+        {
+          "name": "File uploads",
+          "status": "operational"
+        },
+        {
+          "name": "Voice mode",
+          "status": "operational"
+        },
+        {
+          "name": "Image Generation",
+          "status": "operational"
+        },
+        {
+          "name": "Deep Research",
+          "status": "operational"
+        }
+      ],
+      "errors": [],
+      "incidents_available": true,
       "name": "OpenAI",
-      "status": null,
-      "status_description": null,
-      "status_page_url": "https://status.openai.com"
+      "status": "none",
+      "status_description": "All Systems Operational",
+      "status_page_url": "https://status.openai.com",
+      "summary_available": true
     }
   },
-  "risk_level": "unknown",
+  "risk_level": "elevated",
   "schema_version": "1.0",
   "trends": {
-    "24_hours": [],
-    "7_days": []
+    "24_hours": [
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T19:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T20:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T21:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T23:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T01:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T02:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T03:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T04:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T05:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T06:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T07:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T08:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T09:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T10:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-19T13:00:00Z",
+        "provider_observations": 5
+      }
+    ],
+    "7_days": [
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-13T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-14T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-15T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-16T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-17T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-18T00:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-19T00:00:00Z",
+        "provider_observations": 5
+      }
+    ]
   }
 }
