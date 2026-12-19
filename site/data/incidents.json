@@ -2557,6 +2557,72 @@
       "status": "resolved",
       "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
       "updated_at": "2026-12-18T20:47:26Z"
+    },
+    {
+      "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:km1ylh66ddcx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-19T17:57:08Z",
+      "provider": "anthropic",
+      "provider_incident_id": "km1ylh66ddcx",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "0738c868a3f29f3559ffda86c4ffb4f552f33bf0dd75d80347932a8d2594c8fd",
+      "source_url": "https://stspg.io/l42xrw8rf59h",
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "investigating",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "updated_at": "2026-12-19T17:55:43Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-09T00:48:45Z",
+      "event_id": "cloudflare:iobqz9kw2ahz",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-19T17:57:08Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "iobqz9kw2ahz",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "26b55102642b90c7cc7b014c59de4aeae23f7eacc451376b66e101948dae7dc9",
+      "source_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26Z",
+      "status": "resolved",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "Notifications"
+      ],
+      "ended_at": "2026-12-19T15:48:18Z",
+      "event_id": "cloudflare:t5adk43k0vij",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-19T17:57:08Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "t5adk43k0vij",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "0798d886ebe8803dd342d2fefc97e9e0fd11f9eee5aaaa641c1907e4f6761ca7",
+      "source_url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+      "started_at": "2026-12-19T14:46:32Z",
+      "status": "resolved",
+      "title": "PagerDuty Alert Delivery Delays",
+      "updated_at": "2026-12-19T15:48:18Z"
     }
   ],
   "schema_version": "1.0"

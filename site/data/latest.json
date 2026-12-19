@@ -2,6 +2,23 @@
   "active_incidents": [
     {
       "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:km1ylh66ddcx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "provider": "anthropic",
+      "provider_incident_id": "km1ylh66ddcx",
+      "schema_version": "1.0",
+      "source_url": "https://stspg.io/l42xrw8rf59h",
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "investigating",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "updated_at": "2026-12-19T17:55:43Z"
+    },
+    {
+      "affected_services": [
         "WARP"
       ],
       "ended_at": null,
@@ -18,22 +35,24 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-19T14:12:06Z",
-  "correlation_signals": [],
+  "as_of": "2026-12-19T17:57:08Z",
+  "correlation_signals": [
+    {
+      "causality_claimed": false,
+      "classification": "cross_provider_temporal_overlap",
+      "incident_ids": [
+        "anthropic:km1ylh66ddcx",
+        "cloudflare:qknwl1v68721"
+      ],
+      "observed_at": "2026-12-19T17:57:08Z",
+      "provider_ids": [
+        "anthropic",
+        "cloudflare"
+      ]
+    }
+  ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-12T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-12T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-12T17:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-12T18:00:00Z"
@@ -691,16 +710,28 @@
       "period_start": "2026-12-19T13:00:00Z"
     },
     {
-      "incident_starts": 0,
+      "incident_starts": 1,
       "period_start": "2026-12-19T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T16:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-19T17:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 125,
-    "observation_records": 10
+    "incident_records": 128,
+    "observation_records": 15
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -709,12 +740,12 @@
   },
   "providers": {
     "anthropic": {
-      "active_incident_count": 0,
+      "active_incident_count": 1,
       "availability": "available",
       "components": [
         {
           "name": "claude.ai",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Claude Platform on AWS",
@@ -756,8 +787,8 @@
       "errors": [],
       "incidents_available": true,
       "name": "Anthropic",
-      "status": "none",
-      "status_description": "All Systems Operational",
+      "status": "minor",
+      "status_description": "Partially Degraded Service",
       "status_page_url": "https://status.anthropic.com",
       "summary_available": true
     },
@@ -1707,7 +1738,7 @@
         },
         {
           "name": "Rio de Janeiro, Brazil - (GIG)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Kathmandu, Nepal - (KTM)",
@@ -2869,24 +2900,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-18T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-18T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-18T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-18T18:00:00Z",
         "provider_observations": 0
       },
@@ -3009,6 +3022,24 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T14:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.67,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-19T17:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3049,10 +3080,10 @@
         "provider_observations": 0
       },
       {
-        "average_active_incidents": 0.33,
+        "average_active_incidents": 0.44,
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
