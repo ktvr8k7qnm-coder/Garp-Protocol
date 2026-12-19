@@ -1,0 +1,83 @@
+{
+  "active_incidents": [],
+  "as_of": null,
+  "correlation_signals": [],
+  "data_status": "unavailable",
+  "integrity": {
+    "algorithm": "SHA-256",
+    "anchored": false,
+    "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
+    "incident_records": 0,
+    "observation_records": 0
+  },
+  "provider_coverage": {
+    "incident_feeds_available": 0,
+    "summary_available": 0,
+    "total": 5
+  },
+  "providers": {
+    "anthropic": {
+      "active_incident_count": null,
+      "availability": "unavailable",
+      "components": [],
+      "errors": ["Awaiting first scheduled collection."],
+      "incidents_available": false,
+      "name": "Anthropic",
+      "status": null,
+      "status_description": null,
+      "status_page_url": "https://status.anthropic.com",
+      "summary_available": false
+    },
+    "cloudflare": {
+      "active_incident_count": null,
+      "availability": "unavailable",
+      "components": [],
+      "errors": ["Awaiting first scheduled collection."],
+      "incidents_available": false,
+      "name": "Cloudflare",
+      "status": null,
+      "status_description": null,
+      "status_page_url": "https://www.cloudflarestatus.com",
+      "summary_available": false
+    },
+    "groq": {
+      "active_incident_count": null,
+      "availability": "unavailable",
+      "components": [],
+      "errors": ["Awaiting first scheduled collection."],
+      "incidents_available": false,
+      "name": "Groq",
+      "status": null,
+      "status_description": null,
+      "status_page_url": "https://status.groq.com",
+      "summary_available": false
+    },
+    "huggingface": {
+      "active_incident_count": null,
+      "availability": "unavailable",
+      "components": [],
+      "errors": ["Awaiting first scheduled collection."],
+      "incidents_available": false,
+      "name": "Hugging Face",
+      "status": null,
+      "status_description": null,
+      "status_page_url": "https://status.huggingface.co",
+      "summary_available": false
+    },
+    "openai": {
+      "active_incident_count": null,
+      "availability": "unavailable",
+      "components": [],
+      "errors": ["Awaiting first scheduled collection."],
+      "incidents_available": false,
+      "name": "OpenAI",
+      "status": null,
+      "status_description": null,
+      "status_page_url": "https://status.openai.com",
+      "summary_available": false
+    }
+  },
+  "risk_level": "unknown",
+  "routing_advice": "advisory_only; validate with live health checks",
+  "schema_version": "1.0"
+}
