@@ -30,9 +30,9 @@
       "schema_version": "1.0",
       "source_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
       "started_at": "2026-12-19T19:35:20Z",
-      "status": "investigating",
+      "status": "identified",
       "title": "Network Performance Issues in São Paulo, Brazil",
-      "updated_at": "2026-12-19T19:35:40Z"
+      "updated_at": "2026-12-19T21:21:01Z"
     },
     {
       "affected_services": [
@@ -52,7 +52,7 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-19T21:10:18Z",
+  "as_of": "2026-12-19T23:54:43Z",
   "correlation_signals": [
     {
       "causality_claimed": false,
@@ -62,7 +62,7 @@
         "cloudflare:1se6byabmz0c",
         "cloudflare:qknwl1v68721"
       ],
-      "observed_at": "2026-12-19T21:10:18Z",
+      "observed_at": "2026-12-19T23:54:43Z",
       "provider_ids": [
         "anthropic",
         "cloudflare"
@@ -71,14 +71,6 @@
   ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-12T22:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-12T23:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-13T00:00:00Z"
@@ -742,14 +734,22 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-19T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-19T23:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 130,
-    "observation_records": 20
+    "incident_records": 131,
+    "observation_records": 25
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1804,7 +1804,7 @@
         },
         {
           "name": "Santiago, Chile - (SCL)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Reykjavík, Iceland - (KEF)",
@@ -2918,18 +2918,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-18T22:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-18T23:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-19T00:00:00Z",
         "provider_observations": 0
       },
@@ -3058,6 +3046,18 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T21:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-19T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 1.0,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-19T23:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3098,10 +3098,10 @@
         "provider_observations": 0
       },
       {
-        "average_active_incidents": 0.58,
+        "average_active_incidents": 0.67,
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T00:00:00Z",
-        "provider_observations": 20
+        "provider_observations": 25
       }
     ]
   }
