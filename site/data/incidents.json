@@ -2623,6 +2623,46 @@
       "status": "resolved",
       "title": "PagerDuty Alert Delivery Delays",
       "updated_at": "2026-12-19T15:48:18Z"
+    },
+    {
+      "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:km1ylh66ddcx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-19T21:10:18Z",
+      "provider": "anthropic",
+      "provider_incident_id": "km1ylh66ddcx",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "a24b5a54a17e2c6d2db2b97fe077c123761805b8deb5fa84bfb8f00c8bf64491",
+      "source_url": "https://stspg.io/l42xrw8rf59h",
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "investigating",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "updated_at": "2026-12-19T19:56:07Z"
+    },
+    {
+      "affected_services": [
+        "São Paulo, Brazil - (GRU)"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:1se6byabmz0c",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-19T21:10:18Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "1se6byabmz0c",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "422d01d389d7c2063f1624337104d52a83921df797f09b6ef371de53d1973fc2",
+      "source_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "started_at": "2026-12-19T19:35:20Z",
+      "status": "investigating",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "updated_at": "2026-12-19T19:35:40Z"
     }
   ],
   "schema_version": "1.0"
