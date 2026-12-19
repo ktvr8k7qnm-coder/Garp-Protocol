@@ -28,6 +28,36 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Check Python syntax
         run: python -m compileall -q scripts tests
+      - name: Verify live provider APIs
+        if: github.event_name == 'pull_request'
+        run: |
+          python scripts/collect.py --data-dir "$RUNNER_TEMP/garp-live-check"
+          python - "$RUNNER_TEMP/garp-live-check/latest.json" <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+
+          from scripts.collect import PROVIDERS
+
+          latest = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          coverage = latest["provider_coverage"]
+          expected = len(PROVIDERS)
+          if (
+              latest["data_status"] != "available"
+              or coverage["summary_available"] != expected
+              or coverage["incident_feeds_available"] != expected
+          ):
+              unavailable = [
+                  f"{provider_id}: {provider['availability']}"
+                  for provider_id, provider in latest["providers"].items()
+                  if provider["availability"] != "available"
+              ]
+              raise SystemExit(
+                  f"Live provider API check failed ({expected} required): "
+                  + ", ".join(unavailable)
+              )
+          print(f"Live provider API check passed: {expected}/{expected} providers.")
+          PY
 
   collect-and-deploy:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -43,6 +73,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
