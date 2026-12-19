@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GARP monitors official AI provider status feeds and publishes transparent, timestamped reliability signals.">
+    <title>GARP | Reliability Observatory</title>
+    <link rel="stylesheet" href="./app.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="GARP Reliability Observatory home">
+        <span class="brand-mark">G</span>
+        <span>GARP <small>GLOBAL AI RELIABILITY PROTOCOL</small></span>
+      </a>
+      <div class="masthead-links">
+        <a href="./risk-feed.json">Machine-readable risk feed <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/ktvr8k7qnm-coder/Garp-Protocol">Source <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">PUBLIC STATUS SIGNALS · UTC</p>
+          <h1>Reliability,<br><em>without guesswork.</em></h1>
+          <p class="lede">A transparent view of provider-reported incidents across AI infrastructure. Unknown stays unknown; temporal overlap is not causation.</p>
+        </div>
+        <div class="overall-card" aria-live="polite">
+          <span class="eyebrow">CURRENT RISK SIGNAL</span>
+          <strong id="risk-level" class="risk unknown">Data unavailable</strong>
+          <span id="risk-detail" class="muted">Waiting for the first successful collection.</span>
+          <span id="as-of" class="timestamp">No observation recorded</span>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SOURCE COVERAGE</p>
+            <h2>Provider status</h2>
+          </div>
+          <span id="coverage" class="coverage-pill">0 / 5 sources available</span>
+        </div>
+        <div id="providers" class="provider-grid" aria-live="polite">
+          <p class="empty-state">Provider data is unavailable until collected from official status APIs.</p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">REPORTED INCIDENT STARTS</p>
+            <h2>Hourly density · last 7 days</h2>
+          </div>
+          <span class="muted">UTC · one cell per hour</span>
+        </div>
+        <div class="heatmap-shell">
+          <div id="heatmap-days" class="heatmap-days" aria-hidden="true"></div>
+          <div id="heatmap" class="heatmap" role="img" aria-label="Hourly incident start heatmap"></div>
+        </div>
+        <div class="heatmap-hours" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24 UTC</span></div>
+        <div class="heatmap-legend"><span>Fewer</span><i class="level-0"></i><i class="level-1"></i><i class="level-2"></i><i class="level-3"></i><span>More</span></div>
+      </section>
+
+      <section class="trend-grid">
+        <article class="section-block trend-card">
+          <div class="section-heading">
+            <div><p class="eyebrow">OBSERVATION TREND</p><h2>Last 24 hours</h2></div>
+          </div>
+          <canvas id="trend-24h" height="170" aria-label="Average active provider-reported incidents by hour, last 24 hours"></canvas>
+          <p class="chart-caption">Average active incidents per successful provider observation. Muted bars indicate partial coverage; gaps are unavailable.</p>
+        </article>
+        <article class="section-block trend-card">
+          <div class="section-heading">
+            <div><p class="eyebrow">OBSERVATION TREND</p><h2>Last 7 days</h2></div>
+          </div>
+          <canvas id="trend-7d" height="170" aria-label="Average active provider-reported incidents by day, last 7 days"></canvas>
+          <p class="chart-caption">Provider-reported observations only; muted bars indicate partial coverage, not request failure rates.</p>
+        </article>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">SIMULTANEOUS REPORTS</p>
+            <h2>Potential cross-provider correlation</h2>
+          </div>
+          <span class="muted">Overlap is not evidence of a shared cause</span>
+        </div>
+        <div id="concurrent" class="concurrent-list">
+          <p class="empty-state">No concurrent incident data is available yet.</p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">APPEND-ONLY RECORDS</p>
+            <h2>Incident history</h2>
+          </div>
+          <a class="text-link" href="./data/incidents.json">View machine-readable archive <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Provider</th><th>Incident</th><th>Provider status</th><th>Started (UTC)</th><th>Revision</th></tr></thead>
+            <tbody id="incident-rows"><tr><td class="empty-state" colspan="5">No provider incident records have been collected.</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="integrity-strip">
+        <div><span class="integrity-icon">#</span><span><strong>SHA-256 record hashes</strong><small id="integrity-detail">Verifying historical records…</small></span></div>
+        <p>Hashes detect changed record bytes; they do not prove provider claims or provide an external timestamp anchor.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>GARP · Independent, provider-reported status signals</span>
+      <span id="refresh-note">Refreshes every 5 minutes</span>
+    </footer>
+  </body>
+</html>
