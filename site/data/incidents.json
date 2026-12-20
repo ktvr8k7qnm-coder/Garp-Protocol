@@ -2683,6 +2683,44 @@
       "status": "identified",
       "title": "Network Performance Issues in São Paulo, Brazil",
       "updated_at": "2026-12-19T21:21:01Z"
+    },
+    {
+      "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:km1ylh66ddcx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-20T04:19:37Z",
+      "provider": "anthropic",
+      "provider_incident_id": "km1ylh66ddcx",
+      "revision": 3,
+      "schema_version": "1.0",
+      "sha256": "0640e54e8c985e98243666872f5b10a298b27841a8ac014cb6b276ea75b5dad5",
+      "source_url": "https://stspg.io/l42xrw8rf59h",
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "investigating",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "updated_at": "2026-12-20T04:11:30Z"
+    },
+    {
+      "affected_services": [],
+      "ended_at": "2026-12-20T03:45:50Z",
+      "event_id": "openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "evidence_type": "provider_report",
+      "impact": "major",
+      "observed_at": "2026-12-20T04:19:37Z",
+      "provider": "openai",
+      "provider_incident_id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "1a986bb059877c8fbf024cbd1033425783238b2d72576df6eef837fec3f66eab",
+      "source_url": "https://status.openai.com/api/v2/incidents.json",
+      "started_at": "2026-12-20T01:03:17Z",
+      "status": "resolved",
+      "title": "Elevated errors and latency across several APIs",
+      "updated_at": "2026-12-20T03:45:50Z"
     }
   ],
   "schema_version": "1.0"

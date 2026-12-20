@@ -15,7 +15,7 @@
       "started_at": "2026-12-19T17:55:43Z",
       "status": "investigating",
       "title": "Some users unable to sign in with Apple on the Claude iOS app",
-      "updated_at": "2026-12-19T19:56:07Z"
+      "updated_at": "2026-12-20T04:11:30Z"
     },
     {
       "affected_services": [
@@ -52,7 +52,7 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-19T23:54:43Z",
+  "as_of": "2026-12-20T04:19:37Z",
   "correlation_signals": [
     {
       "causality_claimed": false,
@@ -62,7 +62,7 @@
         "cloudflare:1se6byabmz0c",
         "cloudflare:qknwl1v68721"
       ],
-      "observed_at": "2026-12-19T23:54:43Z",
+      "observed_at": "2026-12-20T04:19:37Z",
       "provider_ids": [
         "anthropic",
         "cloudflare"
@@ -71,26 +71,6 @@
   ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T00:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T01:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T02:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T03:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T04:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-13T05:00:00Z"
@@ -742,14 +722,34 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-19T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T00:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-20T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T04:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 131,
-    "observation_records": 25
+    "incident_records": 133,
+    "observation_records": 30
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1272,7 +1272,7 @@
         },
         {
           "name": "Dhaka, Bangladesh - (DAC)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Florianopolis, Brazil - (FLN)",
@@ -2918,36 +2918,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-19T00:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T01:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T02:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T03:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T04:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-19T05:00:00Z",
         "provider_observations": 0
       },
@@ -3058,15 +3028,39 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T23:00:00Z",
         "provider_observations": 5
-      }
-    ],
-    "7_days": [
+      },
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-13T00:00:00Z",
+        "period_start": "2026-12-20T00:00:00Z",
         "provider_observations": 0
       },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T01:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T02:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T03:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 1.0,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-20T04:00:00Z",
+        "provider_observations": 5
+      }
+    ],
+    "7_days": [
       {
         "average_active_incidents": null,
         "coverage_percent": null,
@@ -3102,6 +3096,12 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T00:00:00Z",
         "provider_observations": 25
+      },
+      {
+        "average_active_incidents": 1.0,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-20T00:00:00Z",
+        "provider_observations": 5
       }
     ]
   }
