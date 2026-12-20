@@ -52,7 +52,7 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-20T10:18:08Z",
+  "as_of": "2026-12-20T15:44:13Z",
   "correlation_signals": [
     {
       "causality_claimed": false,
@@ -62,7 +62,7 @@
         "cloudflare:1se6byabmz0c",
         "cloudflare:qknwl1v68721"
       ],
-      "observed_at": "2026-12-20T10:18:08Z",
+      "observed_at": "2026-12-20T15:44:13Z",
       "provider_ids": [
         "anthropic",
         "cloudflare"
@@ -71,26 +71,6 @@
   ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-13T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T13:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T15:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-13T16:00:00Z"
@@ -742,6 +722,26 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-20T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T15:00:00Z"
     }
   ],
   "integrity": {
@@ -749,7 +749,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 134,
-    "observation_records": 35
+    "observation_records": 40
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1272,7 +1272,7 @@
         },
         {
           "name": "Dhaka, Bangladesh - (DAC)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Florianopolis, Brazil - (FLN)",
@@ -1804,7 +1804,7 @@
         },
         {
           "name": "Santiago, Chile - (SCL)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Reykjavík, Iceland - (KEF)",
@@ -1836,7 +1836,7 @@
         },
         {
           "name": "Santo Domingo, Dominican Republic - (SDQ)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Addis Ababa, Ethiopia - (ADD)",
@@ -2088,7 +2088,7 @@
         },
         {
           "name": "Bridgetown, Barbados - (BGI)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Brand Protection",
@@ -2918,36 +2918,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-19T11:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-19T13:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-19T14:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-19T16:00:00Z",
         "provider_observations": 0
       },
@@ -3058,6 +3028,36 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T10:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 1.0,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-20T15:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3101,7 +3101,7 @@
         "average_active_incidents": 1.0,
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
