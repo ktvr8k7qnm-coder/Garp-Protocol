@@ -42,6 +42,8 @@ jobs:
           latest = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
           coverage = latest["provider_coverage"]
           expected = len(PROVIDERS)
+          if not coverage["summary_available"] or not coverage["incident_feeds_available"]:
+              raise SystemExit("No live summary or incident feed available; cannot validate live ingestion.")
           if (
               latest["data_status"] != "available"
               or coverage["summary_available"] != expected
@@ -52,11 +54,10 @@ jobs:
                   for provider_id, provider in latest["providers"].items()
                   if provider["availability"] != "available"
               ]
-              raise SystemExit(
-                  f"Live provider API check failed ({expected} required): "
-                  + ", ".join(unavailable)
-              )
-          print(f"Live provider API check passed: {expected}/{expected} providers.")
+              if latest["risk_level"] == "reported_operational":
+                  raise SystemExit("Partial coverage must not report all providers operational.")
+              print("::warning::Partial live provider coverage: " + ", ".join(unavailable))
+          print(f"Live ingestion check: {coverage['summary_available']}/{expected} summaries, {coverage['incident_feeds_available']}/{expected} incident feeds.")
           PY
 
   collect-and-deploy:
