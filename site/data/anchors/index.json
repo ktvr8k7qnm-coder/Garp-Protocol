@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "network": "Bitcoin via OpenTimestamps",
+  "checked_at": null,
+  "verification": "independent Bitcoin node verification required",
+  "client_available": false,
+  "records": []
+}
