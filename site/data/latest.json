@@ -35,7 +35,7 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-20T19:39:16Z",
+  "as_of": "2026-12-20T22:52:58Z",
   "correlation_signals": [
     {
       "causality_claimed": false,
@@ -44,7 +44,7 @@
         "anthropic:km1ylh66ddcx",
         "cloudflare:qknwl1v68721"
       ],
-      "observed_at": "2026-12-20T19:39:16Z",
+      "observed_at": "2026-12-20T22:52:58Z",
       "provider_ids": [
         "anthropic",
         "cloudflare"
@@ -53,18 +53,6 @@
   ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T20:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-13T21:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T22:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-13T23:00:00Z"
@@ -724,6 +712,18 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-20T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T22:00:00Z"
     }
   ],
   "integrity": {
@@ -731,7 +731,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 135,
-    "observation_records": 45
+    "observation_records": 50
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1410,7 +1410,7 @@
         },
         {
           "name": "Ouagadougou, Burkina Faso - (OUA)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Izmir, Turkey - (ADB)",
@@ -1734,7 +1734,7 @@
         },
         {
           "name": "Ribeirao Preto, Brazil - (RAO)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Rio de Janeiro, Brazil - (GIG)",
@@ -2070,7 +2070,7 @@
         },
         {
           "name": "Bridgetown, Barbados - (BGI)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Brand Protection",
@@ -2898,24 +2898,6 @@
   "trends": {
     "24_hours": [
       {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T20:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 1.0,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-19T21:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T22:00:00Z",
-        "provider_observations": 0
-      },
-      {
         "average_active_incidents": 1.0,
         "coverage_percent": 60.0,
         "period_start": "2026-12-19T23:00:00Z",
@@ -3040,6 +3022,24 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T19:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T20:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T21:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.67,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-20T22:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3080,10 +3080,10 @@
         "provider_observations": 25
       },
       {
-        "average_active_incidents": 0.92,
+        "average_active_incidents": 0.87,
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T00:00:00Z",
-        "provider_observations": 20
+        "provider_observations": 25
       }
     ]
   }
