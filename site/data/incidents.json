@@ -2741,6 +2741,26 @@
       "status": "monitoring",
       "title": "Network Performance Issues in São Paulo, Brazil",
       "updated_at": "2026-12-20T07:36:49Z"
+    },
+    {
+      "affected_services": [
+        "São Paulo, Brazil - (GRU)"
+      ],
+      "ended_at": "2026-12-20T15:53:47Z",
+      "event_id": "cloudflare:1se6byabmz0c",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-20T19:39:16Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "1se6byabmz0c",
+      "revision": 4,
+      "schema_version": "1.0",
+      "sha256": "84a6468fe2c54b2ad8cdd7bf67b36bcdff512e4314229dcdee868e402cf39dba",
+      "source_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "started_at": "2026-12-19T19:35:20Z",
+      "status": "resolved",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "updated_at": "2026-12-20T15:53:47Z"
     }
   ],
   "schema_version": "1.0"
