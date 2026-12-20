@@ -2721,6 +2721,26 @@
       "status": "resolved",
       "title": "Elevated errors and latency across several APIs",
       "updated_at": "2026-12-20T03:45:50Z"
+    },
+    {
+      "affected_services": [
+        "São Paulo, Brazil - (GRU)"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:1se6byabmz0c",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-20T10:18:08Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "1se6byabmz0c",
+      "revision": 3,
+      "schema_version": "1.0",
+      "sha256": "7ac8c7569a09d71535b6de01d9fe8f1d94c932394d94fbc4b1c9a9cac35b2843",
+      "source_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "started_at": "2026-12-19T19:35:20Z",
+      "status": "monitoring",
+      "title": "Network Performance Issues in São Paulo, Brazil",
+      "updated_at": "2026-12-20T07:36:49Z"
     }
   ],
   "schema_version": "1.0"

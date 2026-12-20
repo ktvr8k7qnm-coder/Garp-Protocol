@@ -30,9 +30,9 @@
       "schema_version": "1.0",
       "source_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
       "started_at": "2026-12-19T19:35:20Z",
-      "status": "identified",
+      "status": "monitoring",
       "title": "Network Performance Issues in São Paulo, Brazil",
-      "updated_at": "2026-12-19T21:21:01Z"
+      "updated_at": "2026-12-20T07:36:49Z"
     },
     {
       "affected_services": [
@@ -52,7 +52,7 @@
       "updated_at": "2026-12-18T07:26:16Z"
     }
   ],
-  "as_of": "2026-12-20T04:19:37Z",
+  "as_of": "2026-12-20T10:18:08Z",
   "correlation_signals": [
     {
       "causality_claimed": false,
@@ -62,7 +62,7 @@
         "cloudflare:1se6byabmz0c",
         "cloudflare:qknwl1v68721"
       ],
-      "observed_at": "2026-12-20T04:19:37Z",
+      "observed_at": "2026-12-20T10:18:08Z",
       "provider_ids": [
         "anthropic",
         "cloudflare"
@@ -71,30 +71,6 @@
   ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T05:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T06:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T07:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T08:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T09:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-13T10:00:00Z"
-    },
     {
       "incident_starts": 1,
       "period_start": "2026-12-13T11:00:00Z"
@@ -742,14 +718,38 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-20T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-20T10:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 133,
-    "observation_records": 30
+    "incident_records": 134,
+    "observation_records": 35
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1536,7 +1536,7 @@
         },
         {
           "name": "Kingston, Jamaica - (KIN)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Kinshasa, Congo - Kinshasa - (FIH)",
@@ -1836,7 +1836,7 @@
         },
         {
           "name": "Santo Domingo, Dominican Republic - (SDQ)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Addis Ababa, Ethiopia - (ADD)",
@@ -2088,7 +2088,7 @@
         },
         {
           "name": "Bridgetown, Barbados - (BGI)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Brand Protection",
@@ -2918,42 +2918,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-19T05:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T06:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T07:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T08:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T09:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-19T10:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-19T11:00:00Z",
         "provider_observations": 0
       },
@@ -3058,6 +3022,42 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T04:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T05:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T06:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T07:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T08:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-20T09:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 1.0,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-20T10:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3101,7 +3101,7 @@
         "average_active_incidents": 1.0,
         "coverage_percent": 60.0,
         "period_start": "2026-12-20T00:00:00Z",
-        "provider_observations": 5
+        "provider_observations": 10
       }
     ]
   }
