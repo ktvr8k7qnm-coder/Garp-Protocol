@@ -2761,6 +2761,66 @@
       "status": "resolved",
       "title": "Network Performance Issues in São Paulo, Brazil",
       "updated_at": "2026-12-20T15:53:47Z"
+    },
+    {
+      "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": "2026-12-21T16:37:47Z",
+      "event_id": "anthropic:km1ylh66ddcx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-21T18:05:29Z",
+      "provider": "anthropic",
+      "provider_incident_id": "km1ylh66ddcx",
+      "revision": 4,
+      "schema_version": "1.0",
+      "sha256": "0c37e0cc469784e097f6e4f50a9b89c9be2c80926270168ff74380ae20d076e7",
+      "source_url": "https://stspg.io/l42xrw8rf59h",
+      "started_at": "2026-12-19T17:55:43Z",
+      "status": "resolved",
+      "title": "Some users unable to sign in with Apple on the Claude iOS app",
+      "updated_at": "2026-12-21T16:37:47Z"
+    },
+    {
+      "affected_services": [
+        "Amsterdam, Netherlands - (AMS)"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:afbqfnpw4xve",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-21T18:05:29Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "afbqfnpw4xve",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "b7ffcabe89046c21ea24931e687f30f32e155163d095344814e0cd5824f36a55",
+      "source_url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+      "started_at": "2026-12-21T14:27:17Z",
+      "status": "monitoring",
+      "title": "Increased HTTP Errors in Amsterdam",
+      "updated_at": "2026-12-21T14:43:32Z"
+    },
+    {
+      "affected_services": [
+        "WARP"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:qknwl1v68721",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-21T18:05:29Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "qknwl1v68721",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "7a405c4354f399bde4153b81716942828f5309ad3ee28902e7e044b56fe5f8d6",
+      "source_url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+      "started_at": "2026-12-18T07:25:49Z",
+      "status": "investigating",
+      "title": "Incorrect geo location for some Cloudflare WARP users",
+      "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
   "schema_version": "1.0"

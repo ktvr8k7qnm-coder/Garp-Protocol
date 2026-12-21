@@ -2,23 +2,6 @@
   "active_incidents": [
     {
       "affected_services": [
-        "claude.ai"
-      ],
-      "ended_at": null,
-      "event_id": "anthropic:km1ylh66ddcx",
-      "evidence_type": "provider_report",
-      "impact": "minor",
-      "provider": "anthropic",
-      "provider_incident_id": "km1ylh66ddcx",
-      "schema_version": "1.0",
-      "source_url": "https://stspg.io/l42xrw8rf59h",
-      "started_at": "2026-12-19T17:55:43Z",
-      "status": "investigating",
-      "title": "Some users unable to sign in with Apple on the Claude iOS app",
-      "updated_at": "2026-12-20T04:11:30Z"
-    },
-    {
-      "affected_services": [
         "WARP"
       ],
       "ended_at": null,
@@ -32,67 +15,30 @@
       "started_at": "2026-12-18T07:25:49Z",
       "status": "investigating",
       "title": "Incorrect geo location for some Cloudflare WARP users",
-      "updated_at": "2026-12-18T07:26:16Z"
-    }
-  ],
-  "as_of": "2026-12-21T08:21:59Z",
-  "correlation_signals": [
+      "updated_at": "2026-12-21T15:35:44Z"
+    },
     {
-      "causality_claimed": false,
-      "classification": "cross_provider_temporal_overlap",
-      "incident_ids": [
-        "anthropic:km1ylh66ddcx",
-        "cloudflare:qknwl1v68721"
+      "affected_services": [
+        "Amsterdam, Netherlands - (AMS)"
       ],
-      "observed_at": "2026-12-21T08:21:59Z",
-      "provider_ids": [
-        "anthropic",
-        "cloudflare"
-      ]
+      "ended_at": null,
+      "event_id": "cloudflare:afbqfnpw4xve",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "provider": "cloudflare",
+      "provider_incident_id": "afbqfnpw4xve",
+      "schema_version": "1.0",
+      "source_url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+      "started_at": "2026-12-21T14:27:17Z",
+      "status": "monitoring",
+      "title": "Increased HTTP Errors in Amsterdam",
+      "updated_at": "2026-12-21T14:43:32Z"
     }
   ],
+  "as_of": "2026-12-21T18:05:29Z",
+  "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T09:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T10:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T13:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T17:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T18:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-14T19:00:00Z"
@@ -724,14 +670,54 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-21T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T13:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-21T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T18:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 135,
-    "observation_records": 60
+    "incident_records": 138,
+    "observation_records": 65
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -740,12 +726,12 @@
   },
   "providers": {
     "anthropic": {
-      "active_incident_count": 1,
+      "active_incident_count": 0,
       "availability": "available",
       "components": [
         {
           "name": "claude.ai",
-          "status": "degraded_performance"
+          "status": "operational"
         },
         {
           "name": "Claude Platform on AWS",
@@ -787,13 +773,13 @@
       "errors": [],
       "incidents_available": true,
       "name": "Anthropic",
-      "status": "minor",
-      "status_description": "Partially Degraded Service",
+      "status": "none",
+      "status_description": "All Systems Operational",
       "status_page_url": "https://status.anthropic.com",
       "summary_available": true
     },
     "cloudflare": {
-      "active_incident_count": 1,
+      "active_incident_count": 2,
       "availability": "available",
       "components": [
         {
@@ -1254,7 +1240,7 @@
         },
         {
           "name": "Dhaka, Bangladesh - (DAC)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Florianopolis, Brazil - (FLN)",
@@ -1358,7 +1344,7 @@
         },
         {
           "name": "Europe",
-          "status": "partial_outage"
+          "status": "under_maintenance"
         },
         {
           "name": "Guangzhou, China - (CAN)",
@@ -1518,7 +1504,7 @@
         },
         {
           "name": "Kingston, Jamaica - (KIN)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Kinshasa, Congo - Kinshasa - (FIH)",
@@ -1634,7 +1620,7 @@
         },
         {
           "name": "Kampala, Uganda - (EBB)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "China Network",
@@ -1902,7 +1888,7 @@
         },
         {
           "name": "Skopje, Macedonia - (SKP)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Lilongwe, Malawi - (LLW)",
@@ -2710,7 +2696,7 @@
         },
         {
           "name": "Astana, Kazakhstan - (NQZ)",
-          "status": "under_maintenance"
+          "status": "partial_outage"
         },
         {
           "name": "Jamnagar, India - (BDQ)",
@@ -2738,7 +2724,7 @@
         },
         {
           "name": "“Jaipur”, India - (JAI)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Wuhan, China - (WUH)",
@@ -2886,6 +2872,54 @@
         {
           "name": "Deep Research",
           "status": "operational"
+        },
+        {
+          "name": "Agent",
+          "status": "operational"
+        },
+        {
+          "name": "Dots",
+          "status": "operational"
+        },
+        {
+          "name": "Space",
+          "status": "operational"
+        },
+        {
+          "name": "Sites",
+          "status": "operational"
+        },
+        {
+          "name": "Plugins",
+          "status": "operational"
+        },
+        {
+          "name": "Codex on Web",
+          "status": "operational"
+        },
+        {
+          "name": "Codex API",
+          "status": "operational"
+        },
+        {
+          "name": "CLI",
+          "status": "operational"
+        },
+        {
+          "name": "VS Code extension",
+          "status": "operational"
+        },
+        {
+          "name": "FedRAMP",
+          "status": "operational"
+        },
+        {
+          "name": "Ads Manager",
+          "status": "operational"
+        },
+        {
+          "name": "Ads API",
+          "status": "operational"
         }
       ],
       "errors": [],
@@ -2901,66 +2935,6 @@
   "schema_version": "1.0",
   "trends": {
     "24_hours": [
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T09:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 1.0,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-20T10:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T11:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T14:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 1.0,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-20T15:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T18:00:00Z",
-        "provider_observations": 0
-      },
       {
         "average_active_incidents": 0.67,
         "coverage_percent": 60.0,
@@ -3044,6 +3018,66 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-21T08:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T09:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T10:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.67,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-21T18:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3087,7 +3121,7 @@
         "average_active_incidents": 0.67,
         "coverage_percent": 60.0,
         "period_start": "2026-12-21T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
