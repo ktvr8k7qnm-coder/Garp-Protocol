@@ -16,53 +16,12 @@
       "status": "investigating",
       "title": "Incorrect geo location for some Cloudflare WARP users",
       "updated_at": "2026-12-21T15:35:44Z"
-    },
-    {
-      "affected_services": [
-        "Amsterdam, Netherlands - (AMS)"
-      ],
-      "ended_at": null,
-      "event_id": "cloudflare:afbqfnpw4xve",
-      "evidence_type": "provider_report",
-      "impact": "minor",
-      "provider": "cloudflare",
-      "provider_incident_id": "afbqfnpw4xve",
-      "schema_version": "1.0",
-      "source_url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
-      "started_at": "2026-12-21T14:27:17Z",
-      "status": "monitoring",
-      "title": "Increased HTTP Errors in Amsterdam",
-      "updated_at": "2026-12-21T14:43:32Z"
     }
   ],
-  "as_of": "2026-12-21T18:05:29Z",
+  "as_of": "2026-12-22T00:29:18Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T19:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T20:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-14T21:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-14T22:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-14T23:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-15T00:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-15T01:00:00Z"
@@ -708,16 +667,40 @@
       "period_start": "2026-12-21T17:00:00Z"
     },
     {
-      "incident_starts": 0,
+      "incident_starts": 1,
       "period_start": "2026-12-21T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-21T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T00:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 138,
-    "observation_records": 65
+    "incident_records": 140,
+    "observation_records": 70
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -779,7 +762,7 @@
       "summary_available": true
     },
     "cloudflare": {
-      "active_incident_count": 2,
+      "active_incident_count": 1,
       "availability": "available",
       "components": [
         {
@@ -1396,7 +1379,7 @@
         },
         {
           "name": "Ouagadougou, Burkina Faso - (OUA)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Izmir, Turkey - (ADB)",
@@ -1484,7 +1467,7 @@
         },
         {
           "name": "Hong Kong - (HKG)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Oceania",
@@ -1508,7 +1491,7 @@
         },
         {
           "name": "Kinshasa, Congo - Kinshasa - (FIH)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Las Vegas, United States - (LAS)",
@@ -1620,7 +1603,7 @@
         },
         {
           "name": "Kampala, Uganda - (EBB)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "China Network",
@@ -1652,7 +1635,7 @@
         },
         {
           "name": "Moscow, Russia - (DME)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Johor Bahru, Malaysia - (JHB)",
@@ -2696,7 +2679,7 @@
         },
         {
           "name": "Astana, Kazakhstan - (NQZ)",
-          "status": "partial_outage"
+          "status": "under_maintenance"
         },
         {
           "name": "Jamnagar, India - (BDQ)",
@@ -2724,7 +2707,7 @@
         },
         {
           "name": "“Jaipur”, India - (JAI)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Wuhan, China - (WUH)",
@@ -2938,42 +2921,6 @@
       {
         "average_active_incidents": 0.67,
         "coverage_percent": 60.0,
-        "period_start": "2026-12-20T19:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T20:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T21:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.67,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-20T22:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-20T23:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T00:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.67,
-        "coverage_percent": 60.0,
         "period_start": "2026-12-21T01:00:00Z",
         "provider_observations": 5
       },
@@ -3078,15 +3025,45 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-21T18:00:00Z",
         "provider_observations": 5
-      }
-    ],
-    "7_days": [
+      },
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-15T00:00:00Z",
+        "period_start": "2026-12-21T19:00:00Z",
         "provider_observations": 0
       },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T20:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T21:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-21T23:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-22T00:00:00Z",
+        "provider_observations": 5
+      }
+    ],
+    "7_days": [
       {
         "average_active_incidents": null,
         "coverage_percent": null,
@@ -3122,6 +3099,12 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-21T00:00:00Z",
         "provider_observations": 15
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-22T00:00:00Z",
+        "provider_observations": 5
       }
     ]
   }
