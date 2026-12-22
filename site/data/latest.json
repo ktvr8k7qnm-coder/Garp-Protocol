@@ -18,34 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-22T00:29:18Z",
+  "as_of": "2026-12-22T06:59:35Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T01:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T02:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T03:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T04:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T05:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T06:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-15T07:00:00Z"
@@ -693,6 +669,30 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-22T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T06:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 140,
-    "observation_records": 70
+    "observation_records": 75
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1203,7 +1203,7 @@
         },
         {
           "name": "Curitiba, Brazil - (CWB)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Wellington, New Zealand - (WLG)",
@@ -1455,7 +1455,7 @@
         },
         {
           "name": "Tunis, Tunisia - (TUN)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Juazeiro do Norte, Brazil - (JDO)",
@@ -1619,7 +1619,7 @@
         },
         {
           "name": "Porto Alegre, Brazil - (POA)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Minsk, Belarus - (MSQ)",
@@ -1951,7 +1951,7 @@
         },
         {
           "name": "Mumbai, India - (BOM)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "SSL for SaaS Provisioning",
@@ -2679,7 +2679,7 @@
         },
         {
           "name": "Astana, Kazakhstan - (NQZ)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Jamnagar, India - (BDQ)",
@@ -2919,42 +2919,6 @@
   "trends": {
     "24_hours": [
       {
-        "average_active_incidents": 0.67,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-21T01:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T02:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T03:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T04:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T05:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T06:00:00Z",
-        "provider_observations": 0
-      },
-      {
         "average_active_incidents": null,
         "coverage_percent": null,
         "period_start": "2026-12-21T07:00:00Z",
@@ -3061,6 +3025,42 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-22T00:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T01:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T02:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T03:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T04:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T05:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-22T06:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3104,7 +3104,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-22T00:00:00Z",
-        "provider_observations": 5
+        "provider_observations": 10
       }
     ]
   }
