@@ -3001,6 +3001,50 @@
       "status": "resolved",
       "title": "Increased latency and cache purge delays in London, UK",
       "updated_at": "2026-12-23T07:30:10Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T20:09:48Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "82567f3296e466b9cd30e0803d073cbd95ed87cc5a26263d25b92d1750163cd9",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [],
+      "ended_at": "2026-12-23T18:08:00Z",
+      "event_id": "cloudflare:k05f87xs977v",
+      "evidence_type": "provider_report",
+      "impact": "none",
+      "observed_at": "2026-12-23T20:09:48Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "k05f87xs977v",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "0b65f2bb6abc00387f466a290ffe716c767e97282deb191d58734e3e4bd19d66",
+      "source_url": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
+      "started_at": "2026-12-23T18:45:59Z",
+      "status": "resolved",
+      "title": "AI Gateway TypeSafe Jev models returning 503 errors",
+      "updated_at": "2026-12-23T18:46:16Z"
     }
   ],
   "schema_version": "1.0"

@@ -18,34 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-23T14:29:21Z",
+  "as_of": "2026-12-23T20:09:48Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T15:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-16T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T17:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-16T18:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T19:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T20:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-16T21:00:00Z"
@@ -693,14 +669,38 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-23T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T17:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-23T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T20:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 146,
-    "observation_records": 100
+    "incident_records": 148,
+    "observation_records": 105
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -911,7 +911,7 @@
         },
         {
           "name": "Basra, Iraq - (BSR)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Christchurch, New Zealand - (CHC)",
@@ -1231,7 +1231,7 @@
         },
         {
           "name": "Najaf, Iraq - (NJF)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Secondary DNS",
@@ -1371,7 +1371,7 @@
         },
         {
           "name": "Guayaquil, Ecuador - (GYE)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Chengmai, China - (HAK)",
@@ -1443,7 +1443,7 @@
         },
         {
           "name": "Middle East",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Kansas City, United States - (MCI)",
@@ -1643,7 +1643,7 @@
         },
         {
           "name": "Saint-Denis, Réunion - (RUN)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Quito, Ecuador - (UIO)",
@@ -1791,7 +1791,7 @@
         },
         {
           "name": "Addis Ababa, Ethiopia - (ADD)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Zones",
@@ -1971,7 +1971,7 @@
         },
         {
           "name": "San Jose, United States - (SJC)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Thessaloniki, Greece - (SKG)",
@@ -2587,7 +2587,7 @@
         },
         {
           "name": "Chongqing, China - (CKG)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Xiangyang, China - (XFN)",
@@ -2643,7 +2643,7 @@
         },
         {
           "name": "Chengdu, China - (CTU)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Agra, India - (AGR)",
@@ -2921,42 +2921,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-22T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T18:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T19:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-22T20:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-22T21:00:00Z",
         "provider_observations": 0
       },
@@ -3061,6 +3025,42 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-23T14:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T19:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-23T20:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3101,10 +3101,10 @@
         "provider_observations": 20
       },
       {
-        "average_active_incidents": 0.44,
+        "average_active_incidents": 0.42,
         "coverage_percent": 60.0,
         "period_start": "2026-12-23T00:00:00Z",
-        "provider_observations": 15
+        "provider_observations": 20
       }
     ]
   }
