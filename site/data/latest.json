@@ -2,25 +2,6 @@
   "active_incidents": [
     {
       "affected_services": [
-        "CDN/Cache",
-        "CDN Cache Purge",
-        "London, United Kingdom - (LHR)"
-      ],
-      "ended_at": null,
-      "event_id": "cloudflare:hbkppuwxmyjw",
-      "evidence_type": "provider_report",
-      "impact": "minor",
-      "provider": "cloudflare",
-      "provider_incident_id": "hbkppuwxmyjw",
-      "schema_version": "1.0",
-      "source_url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
-      "started_at": "2026-12-23T03:12:47Z",
-      "status": "monitoring",
-      "title": "Increased latency and cache purge delays in London, UK",
-      "updated_at": "2026-12-23T03:15:00Z"
-    },
-    {
-      "affected_services": [
         "WARP"
       ],
       "ended_at": null,
@@ -37,42 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-23T06:48:51Z",
+  "as_of": "2026-12-23T14:29:21Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T07:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-16T08:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T09:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T10:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T13:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T14:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-16T15:00:00Z"
@@ -712,14 +661,46 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-23T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T14:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 145,
-    "observation_records": 95
+    "incident_records": 146,
+    "observation_records": 100
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -781,7 +762,7 @@
       "summary_available": true
     },
     "cloudflare": {
-      "active_incident_count": 2,
+      "active_incident_count": 1,
       "availability": "available",
       "components": [
         {
@@ -930,7 +911,7 @@
         },
         {
           "name": "Basra, Iraq - (BSR)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Christchurch, New Zealand - (CHC)",
@@ -1250,7 +1231,7 @@
         },
         {
           "name": "Najaf, Iraq - (NJF)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Secondary DNS",
@@ -1354,7 +1335,7 @@
         },
         {
           "name": "Istanbul, Turkey - (IST)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Guatemala City, Guatemala - (GUA)",
@@ -1462,7 +1443,7 @@
         },
         {
           "name": "Middle East",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Kansas City, United States - (MCI)",
@@ -1622,7 +1603,7 @@
         },
         {
           "name": "Kampala, Uganda - (EBB)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "China Network",
@@ -1662,7 +1643,7 @@
         },
         {
           "name": "Saint-Denis, Réunion - (RUN)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Quito, Ecuador - (UIO)",
@@ -1810,7 +1791,7 @@
         },
         {
           "name": "Addis Ababa, Ethiopia - (ADD)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Zones",
@@ -1990,7 +1971,7 @@
         },
         {
           "name": "San Jose, United States - (SJC)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Thessaloniki, Greece - (SKG)",
@@ -2940,54 +2921,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-22T07:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T08:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T09:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T10:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T11:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-22T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-22T14:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-22T15:00:00Z",
         "provider_observations": 0
       },
@@ -3080,6 +3013,54 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-23T06:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T07:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T08:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T09:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T10:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-23T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-23T14:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3120,10 +3101,10 @@
         "provider_observations": 20
       },
       {
-        "average_active_incidents": 0.5,
+        "average_active_incidents": 0.44,
         "coverage_percent": 60.0,
         "period_start": "2026-12-23T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }

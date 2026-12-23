@@ -2979,6 +2979,28 @@
       "status": "resolved",
       "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
       "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "CDN/Cache",
+        "CDN Cache Purge",
+        "London, United Kingdom - (LHR)"
+      ],
+      "ended_at": "2026-12-23T07:30:10Z",
+      "event_id": "cloudflare:hbkppuwxmyjw",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T14:29:21Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "hbkppuwxmyjw",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "45868bb51adcc92d412ac22450af7f4be0948ff6cf548be7908756d989279c25",
+      "source_url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+      "started_at": "2026-12-23T03:12:47Z",
+      "status": "resolved",
+      "title": "Increased latency and cache purge delays in London, UK",
+      "updated_at": "2026-12-23T07:30:10Z"
     }
   ],
   "schema_version": "1.0"
