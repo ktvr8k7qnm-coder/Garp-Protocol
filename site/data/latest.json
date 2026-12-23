@@ -18,26 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-22T20:45:57Z",
+  "as_of": "2026-12-23T00:50:15Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T21:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T22:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-15T23:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-16T00:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-16T01:00:00Z"
@@ -693,14 +677,30 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-22T20:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-22T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-22T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-23T00:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 140,
-    "observation_records": 85
+    "incident_records": 142,
+    "observation_records": 90
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -843,7 +843,7 @@
         },
         {
           "name": "Barcelona, Spain - (BCN)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Baghdad, Iraq - (BGW)",
@@ -1327,7 +1327,7 @@
         },
         {
           "name": "Europe",
-          "status": "under_maintenance"
+          "status": "partial_outage"
         },
         {
           "name": "Guangzhou, China - (CAN)",
@@ -1427,7 +1427,7 @@
         },
         {
           "name": "Hengshui, China - (SJW)",
-          "status": "partial_outage"
+          "status": "under_maintenance"
         },
         {
           "name": "Joinville, Brazil - (JOI)",
@@ -1699,7 +1699,7 @@
         },
         {
           "name": "Karachi, Pakistan - (KHI)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Ribeirao Preto, Brazil - (RAO)",
@@ -2011,7 +2011,7 @@
         },
         {
           "name": "Vienna, Austria - (VIE)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "New Delhi, India - (DEL)",
@@ -2031,7 +2031,7 @@
         },
         {
           "name": "Vilnius, Lithuania - (VNO)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Sioux Falls, United States - (FSD)",
@@ -2599,7 +2599,7 @@
         },
         {
           "name": "Jiaxing, China - (JXG)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Tarlac City, Philippines - (CRK)",
@@ -2921,30 +2921,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-21T21:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T22:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-21T23:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-22T00:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-22T01:00:00Z",
         "provider_observations": 0
       },
@@ -3061,15 +3037,33 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-22T20:00:00Z",
         "provider_observations": 5
-      }
-    ],
-    "7_days": [
+      },
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-16T00:00:00Z",
+        "period_start": "2026-12-22T21:00:00Z",
         "provider_observations": 0
       },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-22T23:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-23T00:00:00Z",
+        "provider_observations": 5
+      }
+    ],
+    "7_days": [
       {
         "average_active_incidents": null,
         "coverage_percent": null,
@@ -3105,6 +3099,12 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-22T00:00:00Z",
         "provider_observations": 20
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-23T00:00:00Z",
+        "provider_observations": 5
       }
     ]
   }

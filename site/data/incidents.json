@@ -2859,6 +2859,52 @@
       "status": "resolved",
       "title": "Elevated R2 error rates in Europe",
       "updated_at": "2026-12-21T18:12:48Z"
+    },
+    {
+      "affected_services": [
+        "Email Sending"
+      ],
+      "ended_at": "2026-12-22T22:06:56Z",
+      "event_id": "cloudflare:ajr2y78eq34b",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T00:50:15Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "ajr2y78eq34b",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "2c124b77bf72cf557b737caa9cd6c4c9f8ddd4b3d2d5d074ae1b91b1cbcd642d",
+      "source_url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+      "started_at": "2026-12-22T21:01:56Z",
+      "status": "resolved",
+      "title": "Cloudflare Email Sending Setup Issues",
+      "updated_at": "2026-12-22T22:06:56Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-09T00:48:45Z",
+      "event_id": "cloudflare:iobqz9kw2ahz",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T00:50:15Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "iobqz9kw2ahz",
+      "revision": 3,
+      "schema_version": "1.0",
+      "sha256": "3a5d743f695960c90a131ff38fd1839834e861cf6eb49c2599897b7f1af58f82",
+      "source_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26Z",
+      "status": "resolved",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "updated_at": "2026-12-09T01:18:30Z"
     }
   ],
   "schema_version": "1.0"
