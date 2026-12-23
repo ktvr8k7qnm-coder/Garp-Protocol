@@ -2905,6 +2905,80 @@
       "status": "resolved",
       "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
       "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T06:48:51Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "edb84f6762bf62862a3d9f41690969ab89001f0e8226f53c61d880b6c71cc90e",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [
+        "CDN/Cache",
+        "CDN Cache Purge",
+        "London, United Kingdom - (LHR)"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:hbkppuwxmyjw",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T06:48:51Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "hbkppuwxmyjw",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "8845afe9c18528546881ccaff8a28dbebc348ac78db4444ae9414673acd492ec",
+      "source_url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+      "started_at": "2026-12-23T03:12:47Z",
+      "status": "monitoring",
+      "title": "Increased latency and cache purge delays in London, UK",
+      "updated_at": "2026-12-23T03:15:00Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-09T00:48:45Z",
+      "event_id": "cloudflare:iobqz9kw2ahz",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-23T06:48:51Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "iobqz9kw2ahz",
+      "revision": 4,
+      "schema_version": "1.0",
+      "sha256": "756c1d8b8db88e8646c3b203980baf796359c5fe2155dc4741e4bd2be0e409f6",
+      "source_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26Z",
+      "status": "resolved",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "updated_at": "2026-12-09T01:18:30Z"
     }
   ],
   "schema_version": "1.0"
