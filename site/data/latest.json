@@ -18,34 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-24T14:24:28Z",
+  "as_of": "2026-12-24T20:11:28Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T16:00:00Z"
-    },
-    {
-      "incident_starts": 2,
-      "period_start": "2026-12-17T17:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T18:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T19:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T20:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-17T21:00:00Z"
@@ -693,6 +669,30 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-24T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T20:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 153,
-    "observation_records": 120
+    "observation_records": 125
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1575,7 +1575,7 @@
         },
         {
           "name": "Mexico City, Mexico - (MEX)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Time Services",
@@ -1771,7 +1771,7 @@
         },
         {
           "name": "Lusaka, Zambia - (LUN)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Kuala Lumpur, Malaysia - (KUL)",
@@ -2925,42 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-23T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T18:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T19:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-23T20:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-23T21:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3029,42 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-24T14:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T19:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-24T20:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-24T00:00:00Z",
-        "provider_observations": 15
+        "provider_observations": 20
       }
     ]
   }
