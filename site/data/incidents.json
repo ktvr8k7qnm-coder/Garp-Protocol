@@ -3045,6 +3045,52 @@
       "status": "resolved",
       "title": "AI Gateway TypeSafe Jev models returning 503 errors",
       "updated_at": "2026-12-23T18:46:16Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-24T06:36:46Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 3,
+      "schema_version": "1.0",
+      "sha256": "8b5cb2a1be14e899956be1342a2e0ee43347e888fc60bb9c95ce53d9a82f1fea",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [
+        "Workers"
+      ],
+      "ended_at": "2026-12-24T02:36:33Z",
+      "event_id": "cloudflare:hv3mif375if3",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-24T06:36:46Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "hv3mif375if3",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "23ea8586712584eca66ead5e307d7e54907acac6d848bff805ce112a1e0db9fc",
+      "source_url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+      "started_at": "2026-12-24T02:15:52Z",
+      "status": "resolved",
+      "title": "Elevated errors when creating Workers with static assets",
+      "updated_at": "2026-12-24T02:36:33Z"
     }
   ],
   "schema_version": "1.0"
