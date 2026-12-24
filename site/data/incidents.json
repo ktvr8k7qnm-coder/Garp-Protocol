@@ -3091,6 +3091,72 @@
       "status": "resolved",
       "title": "Elevated errors when creating Workers with static assets",
       "updated_at": "2026-12-24T02:36:33Z"
+    },
+    {
+      "affected_services": [
+        "Network"
+      ],
+      "ended_at": "2026-12-24T10:04:55Z",
+      "event_id": "cloudflare:dhbos9v47xo3",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-24T14:24:28Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "dhbos9v47xo3",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "18aa5d9c8e081cff450a32e57cff7dc7e74d9a5c31597a0ed7f9db6b26611a9e",
+      "source_url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+      "started_at": "2026-12-24T09:28:05Z",
+      "status": "resolved",
+      "title": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "updated_at": "2026-12-24T10:04:55Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-09T00:48:45Z",
+      "event_id": "cloudflare:iobqz9kw2ahz",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-24T14:24:28Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "iobqz9kw2ahz",
+      "revision": 5,
+      "schema_version": "1.0",
+      "sha256": "a9cc079dbfeddb8cb22269c353a957aebaa0f647b5d8e764f4a367218bbffe98",
+      "source_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26Z",
+      "status": "resolved",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "Queretaro, Mexico - (QRO)"
+      ],
+      "ended_at": "2026-12-23T21:18:00Z",
+      "event_id": "cloudflare:pjzreomy4hq0",
+      "evidence_type": "provider_report",
+      "impact": "none",
+      "observed_at": "2026-12-24T14:24:28Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "pjzreomy4hq0",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "25c3e9073d9a18ca240b29039b1ea478667af6affa6a58002c9fc2a53c76f8c2",
+      "source_url": "https://www.cloudflarestatus.com/incidents/pjzreomy4hq0",
+      "started_at": "2026-12-24T06:56:02Z",
+      "status": "resolved",
+      "title": "Network Performance Issues in Queretaro, Mexico",
+      "updated_at": "2026-12-24T07:01:16Z"
     }
   ],
   "schema_version": "1.0"
