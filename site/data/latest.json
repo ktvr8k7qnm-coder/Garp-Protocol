@@ -18,26 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-24T20:11:28Z",
+  "as_of": "2026-12-25T00:19:43Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T21:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T22:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-17T23:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-18T00:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-18T01:00:00Z"
@@ -693,6 +677,22 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-24T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-24T23:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-25T00:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 153,
-    "observation_records": 125
+    "observation_records": 130
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1491,7 +1491,7 @@
         },
         {
           "name": "Kinshasa, Congo - Kinshasa - (FIH)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Las Vegas, United States - (LAS)",
@@ -1699,7 +1699,7 @@
         },
         {
           "name": "Karachi, Pakistan - (KHI)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Ribeirao Preto, Brazil - (RAO)",
@@ -2925,30 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-23T21:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T22:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-23T23:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-24T00:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-24T01:00:00Z",
         "provider_observations": 0
       },
@@ -3065,15 +3041,33 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-24T20:00:00Z",
         "provider_observations": 5
-      }
-    ],
-    "7_days": [
+      },
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-18T00:00:00Z",
+        "period_start": "2026-12-24T21:00:00Z",
         "provider_observations": 0
       },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-24T23:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-25T00:00:00Z",
+        "provider_observations": 5
+      }
+    ],
+    "7_days": [
       {
         "average_active_incidents": 0.67,
         "coverage_percent": 60.0,
@@ -3109,6 +3103,12 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-24T00:00:00Z",
         "provider_observations": 20
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-25T00:00:00Z",
+        "provider_observations": 5
       }
     ]
   }
