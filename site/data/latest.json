@@ -18,26 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-25T19:59:24Z",
+  "as_of": "2026-12-25T23:53:06Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-18T20:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-18T21:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-18T22:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-18T23:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-19T00:00:00Z"
@@ -693,6 +677,22 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-25T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-25T20:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-25T21:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-25T22:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-25T23:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 153,
-    "observation_records": 145
+    "observation_records": 150
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -2925,30 +2925,6 @@
       {
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
-        "period_start": "2026-12-24T20:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-24T21:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-24T22:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-24T23:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
         "period_start": "2026-12-25T00:00:00Z",
         "provider_observations": 5
       },
@@ -3065,6 +3041,30 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-25T19:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-25T20:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-25T21:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-25T22:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-25T23:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-25T00:00:00Z",
-        "provider_observations": 20
+        "provider_observations": 25
       }
     ]
   }
