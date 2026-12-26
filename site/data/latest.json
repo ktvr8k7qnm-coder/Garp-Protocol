@@ -18,30 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-26T11:25:41Z",
+  "as_of": "2026-12-26T16:57:35Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-19T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-19T13:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-19T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-19T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-19T16:00:00Z"
-    },
     {
       "incident_starts": 1,
       "period_start": "2026-12-19T17:00:00Z"
@@ -693,6 +673,26 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-26T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-26T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-26T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-26T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-26T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-26T16:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 153,
-    "observation_records": 160
+    "observation_records": 165
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1911,7 +1911,7 @@
         },
         {
           "name": "Tegucigalpa, Honduras - (TGU)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Support Site",
@@ -2925,36 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-25T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-25T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-25T14:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-25T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-25T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-25T17:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3035,36 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-26T11:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-26T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-26T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-26T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-26T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-26T16:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-26T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
