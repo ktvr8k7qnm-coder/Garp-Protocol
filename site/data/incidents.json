@@ -3198,6 +3198,27 @@
       "status": "monitoring",
       "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
       "updated_at": "2026-12-27T12:46:19Z"
+    },
+    {
+      "affected_services": [
+        "Claude Code",
+        "Claude Cowork"
+      ],
+      "ended_at": "2026-12-27T13:14:16Z",
+      "event_id": "anthropic:vvbkfxvwkx5m",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-27T18:27:23Z",
+      "provider": "anthropic",
+      "provider_incident_id": "vvbkfxvwkx5m",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "d11923f5a7dfc5aff6b67f38e210a702abf5e61e8696a732a518efa66851d75c",
+      "source_url": "https://stspg.io/228ghwd6fym2",
+      "started_at": "2026-12-27T11:21:30Z",
+      "status": "resolved",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "updated_at": "2026-12-27T13:14:16Z"
     }
   ],
   "schema_version": "1.0"
