@@ -3157,6 +3157,26 @@
       "status": "resolved",
       "title": "Network Performance Issues in Queretaro, Mexico",
       "updated_at": "2026-12-24T07:01:16Z"
+    },
+    {
+      "affected_services": [
+        "Dashboard"
+      ],
+      "ended_at": "2026-12-26T22:28:34Z",
+      "event_id": "cloudflare:51k7cxbjprwx",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-27T00:11:56Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "51k7cxbjprwx",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "f02807aa6ae7ea370e22e85a1724997e245cd963f677b86fabaa4cb0be59e688",
+      "source_url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+      "started_at": "2026-12-26T21:54:56Z",
+      "status": "resolved",
+      "title": "Dashboard unavailable for some users",
+      "updated_at": "2026-12-26T22:28:34Z"
     }
   ],
   "schema_version": "1.0"
