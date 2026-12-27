@@ -3177,6 +3177,27 @@
       "status": "resolved",
       "title": "Dashboard unavailable for some users",
       "updated_at": "2026-12-26T22:28:34Z"
+    },
+    {
+      "affected_services": [
+        "Claude Code",
+        "Claude Cowork"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:vvbkfxvwkx5m",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-27T13:00:05Z",
+      "provider": "anthropic",
+      "provider_incident_id": "vvbkfxvwkx5m",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "2deebf2eb06de5b9078a56a901b18082fdbf53c1134ceec722b1c1b6aa54f78e",
+      "source_url": "https://stspg.io/228ghwd6fym2",
+      "started_at": "2026-12-27T11:21:30Z",
+      "status": "monitoring",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "updated_at": "2026-12-27T12:46:19Z"
     }
   ],
   "schema_version": "1.0"

@@ -2,6 +2,24 @@
   "active_incidents": [
     {
       "affected_services": [
+        "Claude Code",
+        "Claude Cowork"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:vvbkfxvwkx5m",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "provider": "anthropic",
+      "provider_incident_id": "vvbkfxvwkx5m",
+      "schema_version": "1.0",
+      "source_url": "https://stspg.io/228ghwd6fym2",
+      "started_at": "2026-12-27T11:21:30Z",
+      "status": "monitoring",
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "updated_at": "2026-12-27T12:46:19Z"
+    },
+    {
+      "affected_services": [
         "WARP"
       ],
       "ended_at": null,
@@ -18,42 +36,24 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-27T05:57:03Z",
-  "correlation_signals": [],
+  "as_of": "2026-12-27T13:00:05Z",
+  "correlation_signals": [
+    {
+      "causality_claimed": false,
+      "classification": "cross_provider_temporal_overlap",
+      "incident_ids": [
+        "anthropic:vvbkfxvwkx5m",
+        "cloudflare:qknwl1v68721"
+      ],
+      "observed_at": "2026-12-27T13:00:05Z",
+      "provider_ids": [
+        "anthropic",
+        "cloudflare"
+      ]
+    }
+  ],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T06:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T07:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T08:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T09:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T10:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-20T13:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-20T14:00:00Z"
@@ -693,14 +693,46 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-27T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T07:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T08:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T10:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-27T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-27T13:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 154,
-    "observation_records": 180
+    "incident_records": 155,
+    "observation_records": 185
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -709,7 +741,7 @@
   },
   "providers": {
     "anthropic": {
-      "active_incident_count": 0,
+      "active_incident_count": 1,
       "availability": "available",
       "components": [
         {
@@ -738,11 +770,11 @@
         },
         {
           "name": "Claude Code",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Claude Cowork",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Claude for Government",
@@ -756,8 +788,8 @@
       "errors": [],
       "incidents_available": true,
       "name": "Anthropic",
-      "status": "none",
-      "status_description": "All Systems Operational",
+      "status": "minor",
+      "status_description": "Partially Degraded Service",
       "status_page_url": "https://status.anthropic.com",
       "summary_available": true
     },
@@ -967,7 +999,7 @@
         },
         {
           "name": "Dammam, Saudi Arabia - (DMM)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Bratislava, Slovakia - (BTS)",
@@ -1443,7 +1475,7 @@
         },
         {
           "name": "Middle East",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Kansas City, United States - (MCI)",
@@ -2327,7 +2359,7 @@
         },
         {
           "name": "Kochi, India - (COK)",
-          "status": "partial_outage"
+          "status": "under_maintenance"
         },
         {
           "name": "Cuiaba, Brazil - (CGB)",
@@ -2703,7 +2735,7 @@
         },
         {
           "name": "Ludhiana, India - (LUH)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "“Jaipur”, India - (JAI)",
@@ -2925,54 +2957,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-26T06:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T07:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T08:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T09:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T10:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-26T11:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-26T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-26T14:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3049,54 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-27T05:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T06:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T07:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T08:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T09:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T10:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-27T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.67,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-27T13:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3105,10 +3137,10 @@
         "provider_observations": 20
       },
       {
-        "average_active_incidents": 0.33,
+        "average_active_incidents": 0.44,
         "coverage_percent": 60.0,
         "period_start": "2026-12-27T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
