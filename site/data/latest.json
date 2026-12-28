@@ -18,50 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-28T10:12:38Z",
+  "as_of": "2026-12-28T20:53:44Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T13:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-21T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T17:00:00Z"
-    },
-    {
-      "incident_starts": 1,
-      "period_start": "2026-12-21T18:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T19:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-21T20:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-21T21:00:00Z"
@@ -693,14 +653,54 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-28T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T14:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-28T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T17:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2026-12-28T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T19:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-28T20:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 158,
-    "observation_records": 205
+    "incident_records": 160,
+    "observation_records": 210
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -899,7 +899,7 @@
         },
         {
           "name": "Bangkok, Thailand - (BKK)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Cape Town, South Africa - (CPT)",
@@ -927,7 +927,7 @@
         },
         {
           "name": "Beirut, Lebanon - (BEY)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Bandar Seri Begawan, Brunei - (BWN)",
@@ -955,7 +955,7 @@
         },
         {
           "name": "Bogotá, Colombia - (BOG)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Load Balancing and Monitoring",
@@ -991,7 +991,7 @@
         },
         {
           "name": "Brasilia, Brazil - (BSB)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Speed Optimizations",
@@ -1183,7 +1183,7 @@
         },
         {
           "name": "Muscat, Oman - (MCT)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Denver, United States - (DEN)",
@@ -1443,7 +1443,7 @@
         },
         {
           "name": "Middle East",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Kansas City, United States - (MCI)",
@@ -1603,7 +1603,7 @@
         },
         {
           "name": "Kampala, Uganda - (EBB)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "China Network",
@@ -1771,7 +1771,7 @@
         },
         {
           "name": "Lusaka, Zambia - (LUN)",
-          "status": "partial_outage"
+          "status": "operational"
         },
         {
           "name": "Kuala Lumpur, Malaysia - (KUL)",
@@ -2171,7 +2171,7 @@
         },
         {
           "name": "Taipei - (TPE)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Security Center",
@@ -2925,66 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-27T11:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.67,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-27T13:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T14:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-27T18:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T19:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-27T20:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-27T21:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3005,66 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-28T10:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-28T19:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-28T20:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-28T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
