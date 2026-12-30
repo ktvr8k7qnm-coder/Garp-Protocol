@@ -3376,6 +3376,78 @@
       "status": "resolved",
       "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
       "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "Phoenix, United States - (PHX)"
+      ],
+      "ended_at": "2026-12-30T14:07:14Z",
+      "event_id": "cloudflare:0cff0oosv7m5",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-30T15:27:26Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "0cff0oosv7m5",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "35aa5890ccd592524f2153b613a52870a7f32419432ebacf2d786b0ebd956a02",
+      "source_url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
+      "started_at": "2026-12-30T08:49:56Z",
+      "status": "resolved",
+      "title": "Network Interconnect issues in Phoenix",
+      "updated_at": "2026-12-30T14:07:14Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-30T15:27:26Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 6,
+      "schema_version": "1.0",
+      "sha256": "ed44526db13665d5904013e65626e44b0f4ae54cd1123c6b7d83b7c49abd95f9",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-09T00:48:45Z",
+      "event_id": "cloudflare:iobqz9kw2ahz",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-30T15:27:26Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "iobqz9kw2ahz",
+      "revision": 7,
+      "schema_version": "1.0",
+      "sha256": "099bb05d4f1042d9f7109b7dd90c59c510093e991401cc41548900fc70a0baae",
+      "source_url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+      "started_at": "2026-12-09T00:27:26Z",
+      "status": "resolved",
+      "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+      "updated_at": "2026-12-09T01:18:30Z"
     }
   ],
   "schema_version": "1.0"
