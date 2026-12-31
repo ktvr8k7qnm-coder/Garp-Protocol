@@ -3448,6 +3448,26 @@
       "status": "resolved",
       "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
       "updated_at": "2026-12-09T01:18:30Z"
+    },
+    {
+      "affected_services": [
+        "R2"
+      ],
+      "ended_at": "2026-12-28T18:10:00Z",
+      "event_id": "cloudflare:kxgowb1vekx6",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-31T09:15:38Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "kxgowb1vekx6",
+      "revision": 2,
+      "schema_version": "1.0",
+      "sha256": "0845b5fd60e146f95f6f18020b6be0ddde73c6f08bb5c06f9cbb0880c9ab6efe",
+      "source_url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+      "started_at": "2026-12-28T18:25:50Z",
+      "status": "resolved",
+      "title": "Network Route Leak",
+      "updated_at": "2026-12-31T02:23:31Z"
     }
   ],
   "schema_version": "1.0"
