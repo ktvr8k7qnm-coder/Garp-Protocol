@@ -3468,6 +3468,26 @@
       "status": "resolved",
       "title": "Network Route Leak",
       "updated_at": "2026-12-31T02:23:31Z"
+    },
+    {
+      "affected_services": [
+        "claude.ai"
+      ],
+      "ended_at": null,
+      "event_id": "anthropic:69zc2j27fhhf",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2026-12-31T22:47:07Z",
+      "provider": "anthropic",
+      "provider_incident_id": "69zc2j27fhhf",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "ebf93ab2d6d892694a254112e194844ad175f103a761347ec18a56493774874b",
+      "source_url": "https://stspg.io/zl2sv0ql20c3",
+      "started_at": "2026-12-31T17:31:41Z",
+      "status": "monitoring",
+      "title": "Some purchases in the Claude iOS app failed or were delayed",
+      "updated_at": "2026-12-31T19:32:16Z"
     }
   ],
   "schema_version": "1.0"
