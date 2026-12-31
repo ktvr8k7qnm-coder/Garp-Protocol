@@ -18,42 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2026-12-31T09:15:38Z",
+  "as_of": "2026-12-31T17:23:02Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T10:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T11:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T13:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-24T17:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-24T18:00:00Z"
@@ -693,6 +661,38 @@
     {
       "incident_starts": 0,
       "period_start": "2026-12-31T09:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T10:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2026-12-31T17:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 167,
-    "observation_records": 255
+    "observation_records": 260
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -1519,7 +1519,7 @@
         },
         {
           "name": "Los Angeles, United States - (LAX)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Madrid, Spain - (MAD)",
@@ -1755,7 +1755,7 @@
         },
         {
           "name": "Santiago, Chile - (SCL)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Reykjavík, Iceland - (KEF)",
@@ -2925,54 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-30T10:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T11:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T14:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-30T15:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-30T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-30T18:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3017,54 @@
         "coverage_percent": 60.0,
         "period_start": "2026-12-31T09:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T10:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T11:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2026-12-31T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2026-12-31T17:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2026-12-31T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
