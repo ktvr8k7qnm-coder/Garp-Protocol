@@ -3526,6 +3526,52 @@
       "status": "resolved",
       "title": "Elevated errors with ChatGPT Work and Projects",
       "updated_at": "2027-01-01T00:27:46Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "AI Search",
+        "Artifacts",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2027-01-01T19:03:32Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 7,
+      "schema_version": "1.0",
+      "sha256": "b475f5a38fc66ebfed6a53d5b0f9145765fc79e1ef5a5bf7dc2407ea2476f63c",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [
+        "R2"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:j3evxpmhjttq",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2027-01-01T19:03:32Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "j3evxpmhjttq",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "9705150ae903644ba76b03a14cccdbfd105c6ebec23e759ecd1135632e2e940c",
+      "source_url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq",
+      "started_at": "2027-01-01T17:12:57Z",
+      "status": "investigating",
+      "title": "Elevated R2 Latency",
+      "updated_at": "2027-01-01T17:13:14Z"
     }
   ],
   "schema_version": "1.0"

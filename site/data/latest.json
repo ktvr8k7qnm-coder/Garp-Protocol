@@ -2,6 +2,23 @@
   "active_incidents": [
     {
       "affected_services": [
+        "R2"
+      ],
+      "ended_at": null,
+      "event_id": "cloudflare:j3evxpmhjttq",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "provider": "cloudflare",
+      "provider_incident_id": "j3evxpmhjttq",
+      "schema_version": "1.0",
+      "source_url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq",
+      "started_at": "2027-01-01T17:12:57Z",
+      "status": "investigating",
+      "title": "Elevated R2 Latency",
+      "updated_at": "2027-01-01T17:13:14Z"
+    },
+    {
+      "affected_services": [
         "WARP"
       ],
       "ended_at": null,
@@ -18,42 +35,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2027-01-01T11:37:33Z",
+  "as_of": "2027-01-01T19:03:32Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T12:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T13:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T14:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T17:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T18:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-25T19:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-25T20:00:00Z"
@@ -693,14 +678,46 @@
     {
       "incident_starts": 0,
       "period_start": "2027-01-01T11:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T12:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T13:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T16:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2027-01-01T17:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-01T19:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 170,
-    "observation_records": 275
+    "incident_records": 172,
+    "observation_records": 280
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -762,7 +779,7 @@
       "summary_available": true
     },
     "cloudflare": {
-      "active_incident_count": 1,
+      "active_incident_count": 2,
       "availability": "available",
       "components": [
         {
@@ -1191,7 +1208,7 @@
         },
         {
           "name": "Colombo, Sri Lanka - (CMB)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Lagos, Nigeria - (LOS)",
@@ -1531,7 +1548,7 @@
         },
         {
           "name": "Islamabad, Pakistan - (ISB)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Cloudflare WAN",
@@ -2323,7 +2340,7 @@
         },
         {
           "name": "R2",
-          "status": "operational"
+          "status": "degraded_performance"
         },
         {
           "name": "Kochi, India - (COK)",
@@ -2925,54 +2942,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2026-12-31T12:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T13:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T14:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2026-12-31T17:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T18:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2026-12-31T19:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2026-12-31T20:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3034,54 @@
         "coverage_percent": 60.0,
         "period_start": "2027-01-01T11:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T12:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T13:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T14:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-01T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.67,
+        "coverage_percent": 60.0,
+        "period_start": "2027-01-01T19:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3105,10 +3122,10 @@
         "provider_observations": 20
       },
       {
-        "average_active_incidents": 0.33,
+        "average_active_incidents": 0.44,
         "coverage_percent": 60.0,
         "period_start": "2027-01-01T00:00:00Z",
-        "provider_observations": 10
+        "provider_observations": 15
       }
     ]
   }
