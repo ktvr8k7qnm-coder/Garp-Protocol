@@ -3592,6 +3592,53 @@
       "status": "resolved",
       "title": "Elevated R2 Latency",
       "updated_at": "2027-01-02T00:01:28Z"
+    },
+    {
+      "affected_services": [
+        "Durable Objects",
+        "Artifacts",
+        "AI Search",
+        "Containers",
+        "D1",
+        "Workers Assets",
+        "Workflows"
+      ],
+      "ended_at": "2026-12-23T02:43:37Z",
+      "event_id": "cloudflare:h3h17rt2ph5g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2027-01-02T19:41:49Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "h3h17rt2ph5g",
+      "revision": 8,
+      "schema_version": "1.0",
+      "sha256": "08f14e931f695de384469086ff5c7c794db5114d1d2ac4a495cbc6c2f4d42f42",
+      "source_url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "started_at": "2026-12-23T02:02:42Z",
+      "status": "resolved",
+      "title": "Durable Objects and Downstream Service Errors in Western North America",
+      "updated_at": "2026-12-23T02:43:37Z"
+    },
+    {
+      "affected_services": [
+        "Network",
+        "Barcelona, Spain - (BCN)"
+      ],
+      "ended_at": "2027-01-02T18:21:00Z",
+      "event_id": "cloudflare:uajmxuh1am3g",
+      "evidence_type": "provider_report",
+      "impact": "minor",
+      "observed_at": "2027-01-02T19:41:49Z",
+      "provider": "cloudflare",
+      "provider_incident_id": "uajmxuh1am3g",
+      "revision": 1,
+      "schema_version": "1.0",
+      "sha256": "0814eaf204e05012c0d5fb170447386c61e56e38bac04f49d275a0eb77f234f7",
+      "source_url": "https://www.cloudflarestatus.com/incidents/uajmxuh1am3g",
+      "started_at": "2027-01-02T18:39:18Z",
+      "status": "resolved",
+      "title": "Network Performance issues in Barcelona",
+      "updated_at": "2027-01-02T18:41:43Z"
     }
   ],
   "schema_version": "1.0"

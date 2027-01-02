@@ -18,30 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2027-01-02T14:40:31Z",
+  "as_of": "2027-01-02T19:41:49Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T15:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T16:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T17:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T18:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T19:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-26T20:00:00Z"
@@ -693,14 +673,34 @@
     {
       "incident_starts": 0,
       "period_start": "2027-01-02T14:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T15:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T16:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T17:00:00Z"
+    },
+    {
+      "incident_starts": 1,
+      "period_start": "2027-01-02T18:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T19:00:00Z"
     }
   ],
   "integrity": {
     "algorithm": "SHA-256",
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
-    "incident_records": 173,
-    "observation_records": 295
+    "incident_records": 175,
+    "observation_records": 300
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -847,7 +847,7 @@
         },
         {
           "name": "Baghdad, Iraq - (BGW)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Asunción, Paraguay - (ASU)",
@@ -875,7 +875,7 @@
         },
         {
           "name": "Baku, Azerbaijan - (GYD)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Bangalore, India - (BLR)",
@@ -919,7 +919,7 @@
         },
         {
           "name": "Austin, United States - (AUS)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Cloud Connector",
@@ -927,7 +927,7 @@
         },
         {
           "name": "Beirut, Lebanon - (BEY)",
-          "status": "operational"
+          "status": "under_maintenance"
         },
         {
           "name": "Bandar Seri Begawan, Brunei - (BWN)",
@@ -979,7 +979,7 @@
         },
         {
           "name": "Doha, Qatar - (DOH)",
-          "status": "under_maintenance"
+          "status": "operational"
         },
         {
           "name": "Brussels, Belgium - (BRU)",
@@ -1255,7 +1255,7 @@
         },
         {
           "name": "Nasiriyah, Iraq - (XNH)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Durham, United States - (RDU)",
@@ -1443,7 +1443,7 @@
         },
         {
           "name": "Middle East",
-          "status": "under_maintenance"
+          "status": "partial_outage"
         },
         {
           "name": "Kansas City, United States - (MCI)",
@@ -2925,36 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2027-01-01T15:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T16:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T17:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T18:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.67,
-        "coverage_percent": 60.0,
-        "period_start": "2027-01-01T19:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2027-01-01T20:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3035,36 @@
         "coverage_percent": 60.0,
         "period_start": "2027-01-02T14:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T15:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T16:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T17:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T18:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2027-01-02T19:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2027-01-02T00:00:00Z",
-        "provider_observations": 15
+        "provider_observations": 20
       }
     ]
   }
