@@ -243,14 +243,14 @@ function drawTrend(canvas, points) {
   const chartWidth = width - left - right;
   const values = points.map((point) => point.average_active_incidents).filter(Number.isFinite);
   if (!values.length) {
-    context.fillStyle = "#91a1b1";
+    context.fillStyle = "#566579";
     context.font = "11px sans-serif";
     context.fillText("No observations collected for this period.", 8, 84);
     return;
   }
   const max = Math.max(1, ...values);
-  context.strokeStyle = "#253546";
-  context.fillStyle = "#91a1b1";
+  context.strokeStyle = "#dbe2ea";
+  context.fillStyle = "#566579";
   context.font = "9px monospace";
   for (let tick = 0; tick <= 2; tick += 1) {
     const y = top + chartHeight * tick / 2;
@@ -266,7 +266,7 @@ function drawTrend(canvas, points) {
     const barHeight = Number.isFinite(value) ? Math.max(2, value / max * chartHeight) : 0;
     const x = left + index * slot + slot * 0.18;
     if (Number.isFinite(value)) {
-      context.fillStyle = point.coverage_percent === 100 ? "#54d6bd" : "#7693a9";
+      context.fillStyle = point.coverage_percent === 100 ? "#2674a7" : "#a6b7c8";
       context.fillRect(x, top + chartHeight - barHeight, Math.max(1, slot * 0.64), barHeight);
     }
     if (point.period_start) {
@@ -275,7 +275,7 @@ function drawTrend(canvas, points) {
         ? date.toLocaleTimeString("en-US", { timeZone: "UTC", hour: "2-digit", hour12: false })
         : date.toLocaleDateString("en-US", { timeZone: "UTC", weekday: "short" });
       if (points.length <= 10 || index % 4 === 0) {
-        context.fillStyle = "#91a1b1";
+        context.fillStyle = "#566579";
         context.fillText(label, x - 2, height - 7);
       }
     }
