@@ -18,38 +18,10 @@
       "updated_at": "2026-12-21T15:35:44Z"
     }
   ],
-  "as_of": "2027-01-02T00:40:25Z",
+  "as_of": "2027-01-02T07:15:22Z",
   "correlation_signals": [],
   "data_status": "partial",
   "hourly_incident_density": [
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T01:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T02:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T03:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T04:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T05:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T06:00:00Z"
-    },
-    {
-      "incident_starts": 0,
-      "period_start": "2026-12-26T07:00:00Z"
-    },
     {
       "incident_starts": 0,
       "period_start": "2026-12-26T08:00:00Z"
@@ -693,6 +665,34 @@
     {
       "incident_starts": 0,
       "period_start": "2027-01-02T00:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T01:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T02:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T03:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T04:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T05:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T06:00:00Z"
+    },
+    {
+      "incident_starts": 0,
+      "period_start": "2027-01-02T07:00:00Z"
     }
   ],
   "integrity": {
@@ -700,7 +700,7 @@
     "anchored": false,
     "canonicalization": "UTF-8 JSON with sorted keys and compact separators",
     "incident_records": 173,
-    "observation_records": 285
+    "observation_records": 290
   },
   "provider_coverage": {
     "incident_feeds_available": 3,
@@ -2179,7 +2179,7 @@
         },
         {
           "name": "Aracatuba, Brazil - (ARU)",
-          "status": "operational"
+          "status": "partial_outage"
         },
         {
           "name": "Monterrey, Mexico - (MTY)",
@@ -2925,48 +2925,6 @@
       {
         "average_active_incidents": null,
         "coverage_percent": null,
-        "period_start": "2027-01-01T01:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T02:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": 0.33,
-        "coverage_percent": 60.0,
-        "period_start": "2027-01-01T03:00:00Z",
-        "provider_observations": 5
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T04:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T05:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T06:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
-        "period_start": "2027-01-01T07:00:00Z",
-        "provider_observations": 0
-      },
-      {
-        "average_active_incidents": null,
-        "coverage_percent": null,
         "period_start": "2027-01-01T08:00:00Z",
         "provider_observations": 0
       },
@@ -3065,6 +3023,48 @@
         "coverage_percent": 60.0,
         "period_start": "2027-01-02T00:00:00Z",
         "provider_observations": 5
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T01:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T02:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T03:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T04:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T05:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": null,
+        "coverage_percent": null,
+        "period_start": "2027-01-02T06:00:00Z",
+        "provider_observations": 0
+      },
+      {
+        "average_active_incidents": 0.33,
+        "coverage_percent": 60.0,
+        "period_start": "2027-01-02T07:00:00Z",
+        "provider_observations": 5
       }
     ],
     "7_days": [
@@ -3108,7 +3108,7 @@
         "average_active_incidents": 0.33,
         "coverage_percent": 60.0,
         "period_start": "2027-01-02T00:00:00Z",
-        "provider_observations": 5
+        "provider_observations": 10
       }
     ]
   }
